@@ -7,12 +7,12 @@
     "forum_username": null,
     "period": "2026-11",
     "period_label": "November 2026",
-    "generated_at": "2026-11-29T04:12:24+00:00",
-    "points_total": 140,
-    "points_github": 140,
+    "generated_at": "2026-11-30T04:11:19+00:00",
+    "points_total": 170,
+    "points_github": 170,
     "points_content": 0,
     "points_forum": 0,
-    "issues_created": 14,
+    "issues_created": 17,
     "prs_created": 0,
     "prs_merged": 0,
     "blog_posts": 0,
@@ -20,6 +20,27 @@
     "replies": 0,
     "solutions": 0,
     "github_issues": [
+        {
+            "title": "Removing spec.backup leaves the PITR binlog collector Deployment and Service running",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2640",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-29",
+            "state": "open"
+        },
+        {
+            "title": "Removing spec.pxc.replicationChannels leaves stale entries in status.pxcReplication",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2639",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-29",
+            "state": "open"
+        },
+        {
+            "title": "Per-replset headless Service is not deleted when a replica set is removed from spec.replsets",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2783",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-11-29",
+            "state": "open"
+        },
         {
             "title": "SmartUpdate blocks newer CR generations in waitPodRestart while waiting up to 2 hours on a stale rollout",
             "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2638",
