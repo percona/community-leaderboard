@@ -7,7 +7,7 @@
     "forum_username": null,
     "period": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-11-30T04:11:19+00:00",
+    "generated_at": "2026-12-01T04:13:26+00:00",
     "points_total": 825,
     "points_github": 825,
     "points_content": 0,
@@ -66,7 +66,7 @@
             "state": "open"
         },
         {
-            "title": "K8SPSMDB-1975  deploy: drop env vars the operator does not read",
+            "title": "K8SPSMDB-1975: drop env vars the operator does not read",
             "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/pull\/2761",
             "repo": "percona\/percona-server-mongodb-operator",
             "date": "2026-11-26",

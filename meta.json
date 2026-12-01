@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-30T04:11:19+00:00",
+    "generated_at": "2026-12-01T04:13:26+00:00",
     "default_period": "2026",
     "periods": [
         {
@@ -61,6 +61,11 @@
             "key": "2025-Q1",
             "label": "Q1 2025",
             "type": "quarter"
+        },
+        {
+            "key": "2026-12",
+            "label": "December 2026",
+            "type": "month"
         },
         {
             "key": "2026-11",

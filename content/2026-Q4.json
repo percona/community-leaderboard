@@ -2,11 +2,32 @@
     "period": "2026-Q4",
     "period_type": "quarter",
     "period_label": "Q4 2026",
-    "generated_at": "2026-11-30T04:11:19+00:00",
+    "generated_at": "2026-12-01T04:13:26+00:00",
     "category": "content",
     "top30": [
         {
             "rank": 1,
+            "user_key": "bl-neil-armitage",
+            "name": "Neil Armitage",
+            "display_name": "Neil Armitage",
+            "avatar_url": null,
+            "profile_url": "\/web\/leaderboard\/profile?blog=Neil+Armitage",
+            "github_login": null,
+            "forum_username": null,
+            "points_total": 200,
+            "points_github": 0,
+            "points_content": 200,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 2,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 2,
             "user_key": "bl-isobel-smith",
             "name": "Isobel Smith",
             "display_name": "Isobel Smith",
@@ -27,7 +48,7 @@
             "solutions": 0
         },
         {
-            "rank": 2,
+            "rank": 3,
             "user_key": "bl-marno-krahmer",
             "name": "Marno Krahmer",
             "display_name": "Marno Krahmer",
@@ -48,7 +69,7 @@
             "solutions": 0
         },
         {
-            "rank": 3,
+            "rank": 4,
             "user_key": "bl-yevhen-patlan",
             "name": "Yevhen Patlan",
             "display_name": "Yevhen Patlan",
@@ -69,7 +90,7 @@
             "solutions": 0
         },
         {
-            "rank": 4,
+            "rank": 5,
             "user_key": "bl-oleg-naryzhnykh",
             "name": "Oleg Naryzhnykh",
             "display_name": "Oleg Naryzhnykh",
@@ -90,7 +111,7 @@
             "solutions": 0
         },
         {
-            "rank": 5,
+            "rank": 6,
             "user_key": "bl-aslan-akhmetov",
             "name": "Aslan Akhmetov",
             "display_name": "Aslan Akhmetov",
@@ -111,7 +132,7 @@
             "solutions": 0
         },
         {
-            "rank": 6,
+            "rank": 7,
             "user_key": "bl-timothy-olaleke",
             "name": "Timothy Olaleke",
             "display_name": "Timothy Olaleke",
@@ -132,33 +153,12 @@
             "solutions": 0
         },
         {
-            "rank": 7,
+            "rank": 8,
             "user_key": "bl-jack-vansickle",
             "name": "Jack VanSickle",
             "display_name": "Jack VanSickle",
             "avatar_url": null,
             "profile_url": "\/web\/leaderboard\/profile?blog=Jack+VanSickle",
-            "github_login": null,
-            "forum_username": null,
-            "points_total": 100,
-            "points_github": 0,
-            "points_content": 100,
-            "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 1,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 8,
-            "user_key": "bl-neil-armitage",
-            "name": "Neil Armitage",
-            "display_name": "Neil Armitage",
-            "avatar_url": null,
-            "profile_url": "\/web\/leaderboard\/profile?blog=Neil+Armitage",
             "github_login": null,
             "forum_username": null,
             "points_total": 100,
