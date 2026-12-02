@@ -7,12 +7,12 @@
     "forum_username": null,
     "period": "2026-Q4",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-01T04:13:26+00:00",
-    "points_total": 210,
-    "points_github": 210,
+    "generated_at": "2026-12-02T04:14:33+00:00",
+    "points_total": 260,
+    "points_github": 260,
     "points_content": 0,
     "points_forum": 0,
-    "issues_created": 11,
+    "issues_created": 16,
     "prs_created": 1,
     "prs_merged": 1,
     "blog_posts": 0,
@@ -20,6 +20,41 @@
     "replies": 0,
     "solutions": 0,
     "github_issues": [
+        {
+            "title": "`latestRestorableTime` can advance beyond a PITR gap",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2798",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Search credential rotation fails after renaming `userAdmin`",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2797",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Removed replica-set cleanup fails with a custom replica-set name",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2793",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Shard retirement remains stuck after a lost `removeShard` completion reply",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2792",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Balancer off mode is mistaken for a completed drain during config-server SmartUpdate",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2791",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
         {
             "title": "Member-only updates reset explicit catch-up settings",
             "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2782",

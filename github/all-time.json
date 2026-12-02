@@ -2,7 +2,7 @@
     "period": "all-time",
     "period_type": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-12-01T04:13:26+00:00",
+    "generated_at": "2026-12-02T04:14:33+00:00",
     "category": "github",
     "top30": [
         {
@@ -490,6 +490,27 @@
         },
         {
             "rank": 24,
+            "user_key": "gh-autokctrl-team",
+            "name": "autokctrl-team",
+            "display_name": "Autokctrl",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/270182909?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=autokctrl-team",
+            "github_login": "autokctrl-team",
+            "forum_username": null,
+            "points_total": 300,
+            "points_github": 300,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 20,
+            "prs_created": 1,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 25,
             "user_key": "gh-izzysmith",
             "name": "IzzySmith",
             "display_name": "Isobel Smith ",
@@ -510,7 +531,7 @@
             "solutions": 0
         },
         {
-            "rank": 25,
+            "rank": 26,
             "user_key": "gh-t-yrka",
             "name": "t-yrka",
             "display_name": "t-yrka",
@@ -531,7 +552,7 @@
             "solutions": 0
         },
         {
-            "rank": 26,
+            "rank": 27,
             "user_key": "gh-japinli",
             "name": "japinli",
             "display_name": "Japin Li",
@@ -552,7 +573,7 @@
             "solutions": 0
         },
         {
-            "rank": 27,
+            "rank": 28,
             "user_key": "gh-aidiew",
             "name": "AidieW",
             "display_name": "AidieW",
@@ -573,7 +594,7 @@
             "solutions": 0
         },
         {
-            "rank": 28,
+            "rank": 29,
             "user_key": "gh-dratushnyy",
             "name": "dratushnyy",
             "display_name": "Dmitry Ratushnyy",
@@ -594,7 +615,7 @@
             "solutions": 0
         },
         {
-            "rank": 29,
+            "rank": 30,
             "user_key": "gh-abogdanov85",
             "name": "abogdanov85",
             "display_name": "Alexey Bogdanov",
@@ -608,27 +629,6 @@
             "points_forum": 0,
             "issues_created": 0,
             "prs_created": 3,
-            "prs_merged": 3,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 30,
-            "user_key": "gh-ebuildy",
-            "name": "ebuildy",
-            "display_name": "Thomas Decaux",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1219817?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=ebuildy",
-            "github_login": "ebuildy",
-            "forum_username": null,
-            "points_total": 295,
-            "points_github": 295,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 2,
-            "prs_created": 2,
             "prs_merged": 3,
             "blog_posts": 0,
             "topics_created": 0,

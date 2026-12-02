@@ -2,7 +2,29 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-01T04:13:26+00:00",
+    "generated_at": "2026-12-02T04:14:33+00:00",
     "category": "forum",
-    "top30": []
+    "top30": [
+        {
+            "rank": 1,
+            "user_key": "fo-tom2026",
+            "name": "Tom2026",
+            "display_name": "Tom2026",
+            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/t\/f04885\/120.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=Tom2026",
+            "github_login": null,
+            "forum_username": "Tom2026",
+            "points_total": 2,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 2,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 1,
+            "solutions": 0
+        }
+    ]
 }

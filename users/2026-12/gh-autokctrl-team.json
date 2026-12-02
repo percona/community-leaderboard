@@ -1,0 +1,64 @@
+{
+    "user_key": "gh-autokctrl-team",
+    "display_name": "Autokctrl",
+    "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/270182909?v=4",
+    "profile_url": "\/web\/leaderboard\/profile?github=autokctrl-team",
+    "github_login": "autokctrl-team",
+    "forum_username": null,
+    "period": "2026-12",
+    "period_label": "December 2026",
+    "generated_at": "2026-12-02T04:14:33+00:00",
+    "points_total": 50,
+    "points_github": 50,
+    "points_content": 0,
+    "points_forum": 0,
+    "issues_created": 5,
+    "prs_created": 0,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 0,
+    "solutions": 0,
+    "github_issues": [
+        {
+            "title": "`latestRestorableTime` can advance beyond a PITR gap",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2798",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Search credential rotation fails after renaming `userAdmin`",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2797",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Removed replica-set cleanup fails with a custom replica-set name",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2793",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Shard retirement remains stuck after a lost `removeShard` completion reply",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2792",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        },
+        {
+            "title": "Balancer off mode is mistaken for a completed drain during config-server SmartUpdate",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2791",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-01",
+            "state": "open"
+        }
+    ],
+    "github_prs": [],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [],
+    "forum_solutions": []
+}

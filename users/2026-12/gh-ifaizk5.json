@@ -1,0 +1,37 @@
+{
+    "user_key": "gh-ifaizk5",
+    "display_name": "Faiz Khan",
+    "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/166289544?v=4",
+    "profile_url": "\/web\/leaderboard\/profile?github=ifaizk5",
+    "github_login": "ifaizk5",
+    "forum_username": null,
+    "period": "2026-12",
+    "period_label": "December 2026",
+    "generated_at": "2026-12-02T04:14:33+00:00",
+    "points_total": 25,
+    "points_github": 25,
+    "points_content": 0,
+    "points_forum": 0,
+    "issues_created": 0,
+    "prs_created": 1,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 0,
+    "solutions": 0,
+    "github_issues": [],
+    "github_prs": [
+        {
+            "title": "PMM-7 Follow the redirect when downloading get-pmm.sh in the migration guide",
+            "url": "https:\/\/github.com\/percona\/pmm\/pull\/6454",
+            "repo": "percona\/pmm",
+            "date": "2026-12-01",
+            "merged": false,
+            "state": "open"
+        }
+    ],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [],
+    "forum_solutions": []
+}
