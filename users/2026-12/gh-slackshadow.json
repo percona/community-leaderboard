@@ -7,12 +7,12 @@
     "forum_username": null,
     "period": "2026-12",
     "period_label": "December 2026",
-    "generated_at": "2026-12-03T04:15:21+00:00",
-    "points_total": 50,
-    "points_github": 50,
+    "generated_at": "2026-12-04T04:14:53+00:00",
+    "points_total": 140,
+    "points_github": 140,
     "points_content": 0,
     "points_forum": 0,
-    "issues_created": 5,
+    "issues_created": 14,
     "prs_created": 0,
     "prs_merged": 0,
     "blog_posts": 0,
@@ -20,6 +20,69 @@
     "replies": 0,
     "solutions": 0,
     "github_issues": [
+        {
+            "title": "A zero-size replset keeps replset and cluster status stuck in initializing forever",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2813",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "NewPBM hardcodes Replsets[0], causing empty MongoDB URI errors and blocking SmartUpdate when the first replset has size 0",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2812",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Persistent custom-user failure makes status.state flap indefinitely between error and ready",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2811",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "checkConfiguration deadlocks when disabling sharding and removing extra replsets in a single spec update",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2810",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Disabling sharding cannot clean up a stale config-server StatefulSet because isAllSfsUpToDate checks the obsolete cfg StatefulSet itself",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2809",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "SmartUpdate deadlocks when replacing a nonvoting pod across a disabled-to-preferTLS transition",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2808",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Replica-set removal precheck omits replset label selector when rs is removed from spec and builds cross-shard hostnames",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2807",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Synchronous 1000s LoadBalancer ingress polling in getServiceIngressAddr blocks reconciliation and strands newer CR specs",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2806",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Changing spec.secrets.encryptionKey on an initialized encrypted cluster generates a new random key Secret and crashloops mongod",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2805",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
         {
             "title": "Default ProxySQL (proxysql-admin) ignores PXC_READ_ONLY=true on read-only replica clusters, crash-looping pxc-monit",
             "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2655",

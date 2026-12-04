@@ -1,0 +1,253 @@
+{
+    "user_key": "gh-slackshadow",
+    "display_name": "slackshadow",
+    "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/313993390?v=4",
+    "profile_url": "\/web\/leaderboard\/profile?github=slackshadow",
+    "github_login": "slackshadow",
+    "forum_username": null,
+    "period": "all-time",
+    "period_label": "All Time",
+    "generated_at": "2026-12-04T04:14:53+00:00",
+    "points_total": 320,
+    "points_github": 320,
+    "points_content": 0,
+    "points_forum": 0,
+    "issues_created": 32,
+    "prs_created": 0,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 0,
+    "solutions": 0,
+    "github_issues": [
+        {
+            "title": "A zero-size replset keeps replset and cluster status stuck in initializing forever",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2813",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "NewPBM hardcodes Replsets[0], causing empty MongoDB URI errors and blocking SmartUpdate when the first replset has size 0",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2812",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Persistent custom-user failure makes status.state flap indefinitely between error and ready",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2811",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "checkConfiguration deadlocks when disabling sharding and removing extra replsets in a single spec update",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2810",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Disabling sharding cannot clean up a stale config-server StatefulSet because isAllSfsUpToDate checks the obsolete cfg StatefulSet itself",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2809",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "SmartUpdate deadlocks when replacing a nonvoting pod across a disabled-to-preferTLS transition",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2808",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Replica-set removal precheck omits replset label selector when rs is removed from spec and builds cross-shard hostnames",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2807",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Synchronous 1000s LoadBalancer ingress polling in getServiceIngressAddr blocks reconciliation and strands newer CR specs",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2806",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Changing spec.secrets.encryptionKey on an initialized encrypted cluster generates a new random key Secret and crashloops mongod",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2805",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-03",
+            "state": "open"
+        },
+        {
+            "title": "Default ProxySQL (proxysql-admin) ignores PXC_READ_ONLY=true on read-only replica clusters, crash-looping pxc-monit",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2655",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-02",
+            "state": "open"
+        },
+        {
+            "title": "Disabling enableVolumeScaling while percona.com\/pvc-resize-in-progress is set permanently wedges the cluster in initializing",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2654",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-02",
+            "state": "open"
+        },
+        {
+            "title": "Storage autoscaling oscillates resize-reject-revert indefinitely on non-expandable or quota-blocked PVCs",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2653",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-02",
+            "state": "open"
+        },
+        {
+            "title": "Aborting a TLS toggle mid-drain leaks operator-written spec.pause=true and leaves the cluster permanently paused",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2652",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-02",
+            "state": "open"
+        },
+        {
+            "title": "isSourcesChanged keys stored failover sources by host only, perpetually rebuilding channels with two same-host different-port sources",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2651",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-02",
+            "state": "open"
+        },
+        {
+            "title": "Removing spec.backup leaves the PITR binlog collector Deployment and Service running",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2640",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-29",
+            "state": "open"
+        },
+        {
+            "title": "Removing spec.pxc.replicationChannels leaves stale entries in status.pxcReplication",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2639",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-29",
+            "state": "open"
+        },
+        {
+            "title": "Per-replset headless Service is not deleted when a replica set is removed from spec.replsets",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2783",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-11-29",
+            "state": "open"
+        },
+        {
+            "title": "SmartUpdate blocks newer CR generations in waitPodRestart while waiting up to 2 hours on a stale rollout",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2638",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-27",
+            "state": "open"
+        },
+        {
+            "title": "reconcileUsers error returns before deploy\/updatePod, preventing configuration rollback that would remove the password policy",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2637",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-27",
+            "state": "open"
+        },
+        {
+            "title": "SmartUpdate deadlocks when HAProxy is unready because outdated unready PXC pods are never replaced",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2636",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-27",
+            "state": "open"
+        },
+        {
+            "title": "Setting spec.pxc.readinessProbes.tcpSocket fails StatefulSet update with \"may not specify more than 1 handler type\"",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2635",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-27",
+            "state": "open"
+        },
+        {
+            "title": "Auto-generated system user passwords can omit digits or letter cases required by MySQL validate_password",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2634",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-27",
+            "state": "open"
+        },
+        {
+            "title": "pxcbackup-controller panics on nil cluster.Spec.Backup when spec.backup is removed while a backup is in progress",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2633",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-27",
+            "state": "open"
+        },
+        {
+            "title": "appStatus reads container logs of foreign Pods matching PXC labels and puts healthy cluster into error state",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2631",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-24",
+            "state": "open"
+        },
+        {
+            "title": "Full cluster crash recovery status patch wipes in-memory CheckNSetDefaults fields, causing nil-pointer panic or empty SSL secret errors",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2630",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-24",
+            "state": "open"
+        },
+        {
+            "title": "Custom user with dbs and empty grants is re-created\/updated on every reconcile",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2629",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-11-24",
+            "state": "open"
+        },
+        {
+            "title": "Custom mongos exec readinessProbe\/livenessProbe Command[0] is overwritten with \/opt\/percona\/mongodb-healthcheck",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2751",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-11-24",
+            "state": "open"
+        },
+        {
+            "title": "Reverting a paused replica-set replacement wedges Reconcile in checkIfUserDataExistInRS before recreating the original StatefulSet",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2750",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-11-24",
+            "state": "open"
+        },
+        {
+            "title": "Disabling Search deletes the mongod ConfigMap while existing Pods still launch with --config",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2749",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-11-24",
+            "state": "open"
+        },
+        {
+            "title": "Enabling spec.search on an unsupported PSMDB image injects useGrpcForSearch and crash-loops mongod",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2748",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-11-24",
+            "state": "open"
+        },
+        {
+            "title": "Removing configured PVC annotations or labels from CR leaves stale keys on existing PVCs",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2741",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-11-23",
+            "state": "open"
+        },
+        {
+            "title": "error condition (ErrorReconcile) is never cleared after transient sharding-transition error",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2513",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-08-06",
+            "state": "open"
+        }
+    ],
+    "github_prs": [],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [],
+    "forum_solutions": []
+}

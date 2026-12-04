@@ -1,0 +1,37 @@
+{
+    "user_key": "gh-dtminnaar",
+    "display_name": "Du Toit Minnaar",
+    "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/3232307?v=4",
+    "profile_url": "\/web\/leaderboard\/profile?github=dtminnaar",
+    "github_login": "dtminnaar",
+    "forum_username": null,
+    "period": "2026-12",
+    "period_label": "December 2026",
+    "generated_at": "2026-12-04T04:14:53+00:00",
+    "points_total": 25,
+    "points_github": 25,
+    "points_content": 0,
+    "points_forum": 0,
+    "issues_created": 0,
+    "prs_created": 1,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 0,
+    "solutions": 0,
+    "github_issues": [],
+    "github_prs": [
+        {
+            "title": "PBM-1878 Keep logical backups restorable after renames and drops during the backup",
+            "url": "https:\/\/github.com\/percona\/percona-backup-mongodb\/pull\/1423",
+            "repo": "percona\/percona-backup-mongodb",
+            "date": "2026-12-03",
+            "merged": false,
+            "state": "open"
+        }
+    ],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [],
+    "forum_solutions": []
+}
