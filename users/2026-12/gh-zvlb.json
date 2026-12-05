@@ -7,13 +7,13 @@
     "forum_username": null,
     "period": "2026-12",
     "period_label": "December 2026",
-    "generated_at": "2026-12-04T04:14:53+00:00",
-    "points_total": 25,
-    "points_github": 25,
+    "generated_at": "2026-12-05T04:14:03+00:00",
+    "points_total": 50,
+    "points_github": 50,
     "points_content": 0,
     "points_forum": 0,
     "issues_created": 0,
-    "prs_created": 1,
+    "prs_created": 2,
     "prs_merged": 0,
     "blog_posts": 0,
     "topics_created": 0,
@@ -21,6 +21,14 @@
     "solutions": 0,
     "github_issues": [],
     "github_prs": [
+        {
+            "title": "Make QPS and Burst of the pod logs\/exec client configurable (PXCO_K8S_CLIENT_QPS, PXCO_K8S_CLIENT_BURST)",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/pull\/2658",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-04",
+            "merged": false,
+            "state": "open"
+        },
         {
             "title": "Make Secret cache field selector configurable (PXCO_SECRET_FIELD_SELECTOR)",
             "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/pull\/2650",

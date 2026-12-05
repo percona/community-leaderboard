@@ -2,7 +2,7 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-04T04:14:53+00:00",
+    "generated_at": "2026-12-05T04:14:03+00:00",
     "category": "global",
     "top30": [
         {
@@ -15,13 +15,13 @@
             "source": "GitHub",
             "github_login": "percona-pcsm-docs-automation[bot]",
             "forum_username": null,
-            "points_total": 225,
-            "points_github": 225,
+            "points_total": 350,
+            "points_github": 350,
             "points_content": 0,
             "points_forum": 0,
             "issues_created": 0,
-            "prs_created": 9,
-            "prs_merged": 0,
+            "prs_created": 11,
+            "prs_merged": 1,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,
@@ -51,6 +51,28 @@
         },
         {
             "rank": 3,
+            "user_key": "gh-obs-packaging-automation-bot-",
+            "name": "obs-packaging-automation[bot]",
+            "display_name": "obs-packaging-automation[bot]",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1683025?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=obs-packaging-automation%5Bbot%5D",
+            "source": "GitHub",
+            "github_login": "obs-packaging-automation[bot]",
+            "forum_username": null,
+            "points_total": 100,
+            "points_github": 100,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 1,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 4,
             "user_key": "gh-pcimring",
             "name": "pcimring",
             "display_name": "Peter Cimring",
@@ -72,7 +94,7 @@
             "solutions": 0
         },
         {
-            "rank": 4,
+            "rank": 5,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -94,7 +116,7 @@
             "solutions": 0
         },
         {
-            "rank": 5,
+            "rank": 6,
             "user_key": "gh-shamimshahraeini",
             "name": "ShamimShahraeini",
             "display_name": "ShamimShahraeini",
@@ -116,7 +138,7 @@
             "solutions": 0
         },
         {
-            "rank": 6,
+            "rank": 7,
             "user_key": "gh-ahirreddy",
             "name": "ahirreddy",
             "display_name": "Ahir Reddy",
@@ -138,7 +160,7 @@
             "solutions": 0
         },
         {
-            "rank": 7,
+            "rank": 8,
             "user_key": "gh-autokctrl-team",
             "name": "autokctrl-team",
             "display_name": "Autokctrl",
@@ -160,7 +182,29 @@
             "solutions": 0
         },
         {
-            "rank": 8,
+            "rank": 9,
+            "user_key": "gh-zvlb",
+            "name": "zvlb",
+            "display_name": "Vladimir",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/31961982?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=zvlb",
+            "source": "GitHub",
+            "github_login": "zvlb",
+            "forum_username": null,
+            "points_total": 50,
+            "points_github": 50,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 2,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 10,
             "user_key": "gh-dtminnaar",
             "name": "dtminnaar",
             "display_name": "Du Toit Minnaar",
@@ -182,7 +226,7 @@
             "solutions": 0
         },
         {
-            "rank": 9,
+            "rank": 11,
             "user_key": "gh-ifaizk5",
             "name": "ifaizk5",
             "display_name": "Faiz Khan",
@@ -204,7 +248,7 @@
             "solutions": 0
         },
         {
-            "rank": 10,
+            "rank": 12,
             "user_key": "gh-marcelohpf",
             "name": "marcelohpf",
             "display_name": "Marcelo HP Ferreira",
@@ -226,7 +270,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 13,
             "user_key": "gh-mvreadyset",
             "name": "mvreadyset",
             "display_name": "mvreadyset",
@@ -248,21 +292,21 @@
             "solutions": 0
         },
         {
-            "rank": 12,
-            "user_key": "gh-zvlb",
-            "name": "zvlb",
-            "display_name": "Vladimir",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/31961982?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=zvlb",
+            "rank": 14,
+            "user_key": "gh-pascalerivard",
+            "name": "pascalerivard",
+            "display_name": "pascalerivard",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57641349?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=pascalerivard",
             "source": "GitHub",
-            "github_login": "zvlb",
+            "github_login": "pascalerivard",
             "forum_username": null,
-            "points_total": 25,
-            "points_github": 25,
+            "points_total": 10,
+            "points_github": 10,
             "points_content": 0,
             "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 1,
+            "issues_created": 1,
+            "prs_created": 0,
             "prs_merged": 0,
             "blog_posts": 0,
             "topics_created": 0,
@@ -270,7 +314,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 15,
             "user_key": "gh-sebastiangrill",
             "name": "sebastiangrill",
             "display_name": "sebastiangrill",
@@ -292,7 +336,29 @@
             "solutions": 0
         },
         {
-            "rank": 14,
+            "rank": 16,
+            "user_key": "gh-sissi20",
+            "name": "sissi20",
+            "display_name": "Iulia Albui",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/26766925?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=sissi20",
+            "source": "GitHub",
+            "github_login": "sissi20",
+            "forum_username": null,
+            "points_total": 10,
+            "points_github": 10,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 1,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 17,
             "user_key": "fo-surendar",
             "name": "Surendar",
             "display_name": "Surendar",
@@ -314,7 +380,29 @@
             "solutions": 0
         },
         {
-            "rank": 15,
+            "rank": 18,
+            "user_key": "fo-edhunter",
+            "name": "edhunter",
+            "display_name": "Georgi",
+            "avatar_url": "https:\/\/forums.percona.com\/user_avatar\/forums.percona.com\/edhunter\/120\/18922_2.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=edhunter",
+            "source": "Forum",
+            "github_login": null,
+            "forum_username": "edhunter",
+            "points_total": 5,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 5,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 1,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 19,
             "user_key": "fo-tom2026",
             "name": "Tom2026",
             "display_name": "Tom2026",

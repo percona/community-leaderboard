@@ -7,20 +7,36 @@
     "forum_username": null,
     "period": "2026-Q4",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-04T04:14:53+00:00",
-    "points_total": 225,
-    "points_github": 225,
+    "generated_at": "2026-12-05T04:14:03+00:00",
+    "points_total": 350,
+    "points_github": 350,
     "points_content": 0,
     "points_forum": 0,
     "issues_created": 0,
-    "prs_created": 9,
-    "prs_merged": 0,
+    "prs_created": 11,
+    "prs_merged": 1,
     "blog_posts": 0,
     "topics_created": 0,
     "replies": 0,
     "solutions": 0,
     "github_issues": [],
     "github_prs": [
+        {
+            "title": "[Automation] [Doc] PCSM-401: feature documentation",
+            "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/135",
+            "repo": "percona\/pcsm-docs",
+            "date": "2026-12-04",
+            "merged": false,
+            "state": "open"
+        },
+        {
+            "title": "[Automation] [Doc] PCSM-401: feature documentation",
+            "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/127",
+            "repo": "percona\/pcsm-docs",
+            "date": "2026-12-04",
+            "merged": false,
+            "state": "closed"
+        },
         {
             "title": "[Automation] [Doc] PCSM-465: feature documentation",
             "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/125",
@@ -35,7 +51,7 @@
             "repo": "percona\/pcsm-docs",
             "date": "2026-12-03",
             "merged": false,
-            "state": "open"
+            "state": "closed"
         },
         {
             "title": "[Doc] PCSM-463: feature documentation",
@@ -66,8 +82,8 @@
             "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/116",
             "repo": "percona\/pcsm-docs",
             "date": "2026-12-03",
-            "merged": false,
-            "state": "open"
+            "merged": true,
+            "state": "closed"
         },
         {
             "title": "[Doc] PCSM-456: feature documentation",
@@ -91,7 +107,7 @@
             "repo": "percona\/pcsm-docs",
             "date": "2026-12-02",
             "merged": false,
-            "state": "open"
+            "state": "closed"
         }
     ],
     "blog_list": [],

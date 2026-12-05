@@ -2,7 +2,7 @@
     "period": "all-time",
     "period_type": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-12-04T04:14:53+00:00",
+    "generated_at": "2026-12-05T04:14:03+00:00",
     "category": "global",
     "top30": [
         {
@@ -15,13 +15,13 @@
             "source": "GitHub",
             "github_login": "obs-packaging-automation[bot]",
             "forum_username": null,
-            "points_total": 1100,
-            "points_github": 1100,
+            "points_total": 1200,
+            "points_github": 1200,
             "points_content": 0,
             "points_forum": 0,
             "issues_created": 0,
-            "prs_created": 17,
-            "prs_merged": 9,
+            "prs_created": 18,
+            "prs_merged": 10,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,
@@ -447,6 +447,28 @@
         },
         {
             "rank": 21,
+            "user_key": "gh-percona-pcsm-docs-automation-bot-",
+            "name": "percona-pcsm-docs-automation[bot]",
+            "display_name": "percona-pcsm-docs-automation[bot]",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1683025?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=percona-pcsm-docs-automation%5Bbot%5D",
+            "source": "GitHub",
+            "github_login": "percona-pcsm-docs-automation[bot]",
+            "forum_username": null,
+            "points_total": 350,
+            "points_github": 350,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 11,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 22,
             "user_key": "gh-eminaktas",
             "name": "eminaktas",
             "display_name": "Emin AKTAS",
@@ -468,7 +490,7 @@
             "solutions": 0
         },
         {
-            "rank": 22,
+            "rank": 23,
             "user_key": "gh-yoav-katz",
             "name": "yoav-katz",
             "display_name": "yoav-katz",
@@ -490,7 +512,7 @@
             "solutions": 0
         },
         {
-            "rank": 23,
+            "rank": 24,
             "user_key": "gh-slackshadow",
             "name": "slackshadow",
             "display_name": "slackshadow",
@@ -512,7 +534,7 @@
             "solutions": 0
         },
         {
-            "rank": 24,
+            "rank": 25,
             "user_key": "gh-l2dy",
             "name": "l2dy",
             "display_name": "Zero King",
@@ -534,7 +556,7 @@
             "solutions": 0
         },
         {
-            "rank": 25,
+            "rank": 26,
             "user_key": "gh-aidiew",
             "name": "AidieW",
             "display_name": "AidieW",
@@ -556,7 +578,7 @@
             "solutions": 0
         },
         {
-            "rank": 26,
+            "rank": 27,
             "user_key": "bl-isobel-smith",
             "name": "Isobel Smith",
             "display_name": "Isobel Smith",
@@ -578,7 +600,7 @@
             "solutions": 0
         },
         {
-            "rank": 27,
+            "rank": 28,
             "user_key": "gh-izzysmith",
             "name": "IzzySmith",
             "display_name": "Isobel Smith ",
@@ -600,7 +622,7 @@
             "solutions": 0
         },
         {
-            "rank": 28,
+            "rank": 29,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -622,7 +644,7 @@
             "solutions": 0
         },
         {
-            "rank": 29,
+            "rank": 30,
             "user_key": "gh-abogdanov85",
             "name": "abogdanov85",
             "display_name": "Alexey Bogdanov",
@@ -638,28 +660,6 @@
             "issues_created": 0,
             "prs_created": 3,
             "prs_merged": 3,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 30,
-            "user_key": "gh-autokctrl-team",
-            "name": "autokctrl-team",
-            "display_name": "Autokctrl",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/270182909?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=autokctrl-team",
-            "source": "GitHub",
-            "github_login": "autokctrl-team",
-            "forum_username": null,
-            "points_total": 300,
-            "points_github": 300,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 20,
-            "prs_created": 1,
-            "prs_merged": 1,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,

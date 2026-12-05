@@ -2,7 +2,7 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-04T04:14:53+00:00",
+    "generated_at": "2026-12-05T04:14:03+00:00",
     "category": "forum",
     "top30": [
         {
@@ -28,6 +28,27 @@
         },
         {
             "rank": 2,
+            "user_key": "fo-edhunter",
+            "name": "edhunter",
+            "display_name": "Georgi",
+            "avatar_url": "https:\/\/forums.percona.com\/user_avatar\/forums.percona.com\/edhunter\/120\/18922_2.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=edhunter",
+            "github_login": null,
+            "forum_username": "edhunter",
+            "points_total": 5,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 5,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 1,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 3,
             "user_key": "fo-tom2026",
             "name": "Tom2026",
             "display_name": "Tom2026",

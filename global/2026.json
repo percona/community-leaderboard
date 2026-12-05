@@ -2,7 +2,7 @@
     "period": "2026",
     "period_type": "year",
     "period_label": "2026",
-    "generated_at": "2026-12-04T04:14:53+00:00",
+    "generated_at": "2026-12-05T04:14:03+00:00",
     "category": "global",
     "top30": [
         {
@@ -15,13 +15,13 @@
             "source": "GitHub",
             "github_login": "obs-packaging-automation[bot]",
             "forum_username": null,
-            "points_total": 1100,
-            "points_github": 1100,
+            "points_total": 1200,
+            "points_github": 1200,
             "points_content": 0,
             "points_forum": 0,
             "issues_created": 0,
-            "prs_created": 17,
-            "prs_merged": 9,
+            "prs_created": 18,
+            "prs_merged": 10,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,
@@ -183,6 +183,28 @@
         },
         {
             "rank": 9,
+            "user_key": "gh-percona-pcsm-docs-automation-bot-",
+            "name": "percona-pcsm-docs-automation[bot]",
+            "display_name": "percona-pcsm-docs-automation[bot]",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1683025?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=percona-pcsm-docs-automation%5Bbot%5D",
+            "source": "GitHub",
+            "github_login": "percona-pcsm-docs-automation[bot]",
+            "forum_username": null,
+            "points_total": 350,
+            "points_github": 350,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 11,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 10,
             "user_key": "gh-kyriosgn0",
             "name": "KyriosGN0",
             "display_name": "AvivGuiser",
@@ -204,7 +226,7 @@
             "solutions": 0
         },
         {
-            "rank": 10,
+            "rank": 11,
             "user_key": "gh-yoav-katz",
             "name": "yoav-katz",
             "display_name": "yoav-katz",
@@ -226,7 +248,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 12,
             "user_key": "gh-slackshadow",
             "name": "slackshadow",
             "display_name": "slackshadow",
@@ -248,7 +270,7 @@
             "solutions": 0
         },
         {
-            "rank": 12,
+            "rank": 13,
             "user_key": "gh-aidiew",
             "name": "AidieW",
             "display_name": "AidieW",
@@ -270,7 +292,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 14,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -292,7 +314,7 @@
             "solutions": 0
         },
         {
-            "rank": 14,
+            "rank": 15,
             "user_key": "gh-abogdanov85",
             "name": "abogdanov85",
             "display_name": "Alexey Bogdanov",
@@ -314,7 +336,7 @@
             "solutions": 0
         },
         {
-            "rank": 15,
+            "rank": 16,
             "user_key": "gh-autokctrl-team",
             "name": "autokctrl-team",
             "display_name": "Autokctrl",
@@ -336,7 +358,7 @@
             "solutions": 0
         },
         {
-            "rank": 16,
+            "rank": 17,
             "user_key": "gh-dratushnyy",
             "name": "dratushnyy",
             "display_name": "Dmitry Ratushnyy",
@@ -358,7 +380,7 @@
             "solutions": 0
         },
         {
-            "rank": 17,
+            "rank": 18,
             "user_key": "gh-kajot-dev",
             "name": "Kajot-dev",
             "display_name": "Jakub Jaruszewski",
@@ -380,7 +402,7 @@
             "solutions": 0
         },
         {
-            "rank": 18,
+            "rank": 19,
             "user_key": "gh-devrimgunduz",
             "name": "devrimgunduz",
             "display_name": "Devrim Gündüz",
@@ -402,7 +424,7 @@
             "solutions": 0
         },
         {
-            "rank": 19,
+            "rank": 20,
             "user_key": "gh-koleo",
             "name": "koleo",
             "display_name": "Nicolas PAYART",
@@ -424,7 +446,7 @@
             "solutions": 0
         },
         {
-            "rank": 20,
+            "rank": 21,
             "user_key": "gh-pcimring",
             "name": "pcimring",
             "display_name": "Peter Cimring",
@@ -440,28 +462,6 @@
             "issues_created": 0,
             "prs_created": 3,
             "prs_merged": 2,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 21,
-            "user_key": "gh-percona-pcsm-docs-automation-bot-",
-            "name": "percona-pcsm-docs-automation[bot]",
-            "display_name": "percona-pcsm-docs-automation[bot]",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1683025?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=percona-pcsm-docs-automation%5Bbot%5D",
-            "source": "GitHub",
-            "github_login": "percona-pcsm-docs-automation[bot]",
-            "forum_username": null,
-            "points_total": 225,
-            "points_github": 225,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 9,
-            "prs_merged": 0,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,
