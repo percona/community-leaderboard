@@ -2,7 +2,7 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-06T04:13:23+00:00",
+    "generated_at": "2026-12-07T04:12:24+00:00",
     "category": "global",
     "top30": [
         {
@@ -293,6 +293,50 @@
         },
         {
             "rank": 14,
+            "user_key": "gh-hrishikeshgore1616",
+            "name": "hrishikeshgore1616",
+            "display_name": "Hrishikesh Gore",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/79449266?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=hrishikeshgore1616",
+            "source": "GitHub",
+            "github_login": "hrishikeshgore1616",
+            "forum_username": null,
+            "points_total": 10,
+            "points_github": 10,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 1,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 15,
+            "user_key": "gh-kokorousaki",
+            "name": "kokorousaki",
+            "display_name": "こころの在り処",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/87707351?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=kokorousaki",
+            "source": "GitHub",
+            "github_login": "kokorousaki",
+            "forum_username": null,
+            "points_total": 10,
+            "points_github": 10,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 1,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 16,
             "user_key": "gh-pascalerivard",
             "name": "pascalerivard",
             "display_name": "pascalerivard",
@@ -314,7 +358,7 @@
             "solutions": 0
         },
         {
-            "rank": 15,
+            "rank": 17,
             "user_key": "gh-sebastiangrill",
             "name": "sebastiangrill",
             "display_name": "sebastiangrill",
@@ -336,7 +380,7 @@
             "solutions": 0
         },
         {
-            "rank": 16,
+            "rank": 18,
             "user_key": "gh-sissi20",
             "name": "sissi20",
             "display_name": "Iulia Albui",
@@ -358,7 +402,7 @@
             "solutions": 0
         },
         {
-            "rank": 17,
+            "rank": 19,
             "user_key": "fo-surendar",
             "name": "Surendar",
             "display_name": "Surendar",
@@ -380,7 +424,7 @@
             "solutions": 0
         },
         {
-            "rank": 18,
+            "rank": 20,
             "user_key": "fo-edhunter",
             "name": "edhunter",
             "display_name": "Georgi",
@@ -402,7 +446,7 @@
             "solutions": 0
         },
         {
-            "rank": 19,
+            "rank": 21,
             "user_key": "fo-ethantaylor",
             "name": "ethantaylor",
             "display_name": "ethantaylor",
@@ -424,7 +468,7 @@
             "solutions": 0
         },
         {
-            "rank": 20,
+            "rank": 22,
             "user_key": "fo-tom2026",
             "name": "Tom2026",
             "display_name": "Tom2026",
