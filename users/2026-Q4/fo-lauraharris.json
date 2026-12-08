@@ -7,22 +7,28 @@
     "forum_username": "lauraharris",
     "period": "2026-Q4",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-07T04:12:24+00:00",
-    "points_total": 10,
+    "generated_at": "2026-12-08T04:12:53+00:00",
+    "points_total": 15,
     "points_github": 0,
     "points_content": 0,
-    "points_forum": 10,
+    "points_forum": 15,
     "issues_created": 0,
     "prs_created": 0,
     "prs_merged": 0,
     "blog_posts": 0,
-    "topics_created": 0,
+    "topics_created": 1,
     "replies": 5,
     "solutions": 0,
     "github_issues": [],
     "github_prs": [],
     "blog_list": [],
-    "forum_topics": [],
+    "forum_topics": [
+        {
+            "title": "Home red light therapy wand: worth it for a beginner?",
+            "url": "https:\/\/forums.percona.com\/t\/home-red-light-therapy-wand-worth-it-for-a-beginner",
+            "date": "2026-12-08"
+        }
+    ],
     "forum_replies": [
         {
             "topic_title": "PostgreSQL Percona TDE",

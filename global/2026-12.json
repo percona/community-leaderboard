@@ -2,11 +2,33 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-07T04:12:24+00:00",
+    "generated_at": "2026-12-08T04:12:53+00:00",
     "category": "global",
     "top30": [
         {
             "rank": 1,
+            "user_key": "gh-obs-packaging-automation-bot-",
+            "name": "obs-packaging-automation[bot]",
+            "display_name": "obs-packaging-automation[bot]",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1683025?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=obs-packaging-automation%5Bbot%5D",
+            "source": "GitHub",
+            "github_login": "obs-packaging-automation[bot]",
+            "forum_username": null,
+            "points_total": 500,
+            "points_github": 500,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 8,
+            "prs_merged": 4,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 2,
             "user_key": "gh-percona-pcsm-docs-automation-bot-",
             "name": "percona-pcsm-docs-automation[bot]",
             "display_name": "percona-pcsm-docs-automation[bot]",
@@ -15,12 +37,12 @@
             "source": "GitHub",
             "github_login": "percona-pcsm-docs-automation[bot]",
             "forum_username": null,
-            "points_total": 350,
-            "points_github": 350,
+            "points_total": 375,
+            "points_github": 375,
             "points_content": 0,
             "points_forum": 0,
             "issues_created": 0,
-            "prs_created": 11,
+            "prs_created": 12,
             "prs_merged": 1,
             "blog_posts": 0,
             "topics_created": 0,
@@ -28,7 +50,7 @@
             "solutions": 0
         },
         {
-            "rank": 2,
+            "rank": 3,
             "user_key": "gh-slackshadow",
             "name": "slackshadow",
             "display_name": "slackshadow",
@@ -44,28 +66,6 @@
             "issues_created": 14,
             "prs_created": 0,
             "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 3,
-            "user_key": "gh-obs-packaging-automation-bot-",
-            "name": "obs-packaging-automation[bot]",
-            "display_name": "obs-packaging-automation[bot]",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1683025?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=obs-packaging-automation%5Bbot%5D",
-            "source": "GitHub",
-            "github_login": "obs-packaging-automation[bot]",
-            "forum_username": null,
-            "points_total": 100,
-            "points_github": 100,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 1,
-            "prs_merged": 1,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,
@@ -249,6 +249,28 @@
         },
         {
             "rank": 12,
+            "user_key": "gh-jinpark-do",
+            "name": "jinpark-do",
+            "display_name": "jinpark-do",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/194136804?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=jinpark-do",
+            "source": "GitHub",
+            "github_login": "jinpark-do",
+            "forum_username": null,
+            "points_total": 25,
+            "points_github": 25,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 1,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 13,
             "user_key": "gh-marcelohpf",
             "name": "marcelohpf",
             "display_name": "Marcelo HP Ferreira",
@@ -270,7 +292,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 14,
             "user_key": "gh-mvreadyset",
             "name": "mvreadyset",
             "display_name": "mvreadyset",
@@ -292,7 +314,29 @@
             "solutions": 0
         },
         {
-            "rank": 14,
+            "rank": 15,
+            "user_key": "gh-whitechocola",
+            "name": "WhiteChocola",
+            "display_name": "WhiteChocola",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/2316741?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=WhiteChocola",
+            "source": "GitHub",
+            "github_login": "WhiteChocola",
+            "forum_username": null,
+            "points_total": 10,
+            "points_github": 10,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 1,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 16,
             "user_key": "gh-hrishikeshgore1616",
             "name": "hrishikeshgore1616",
             "display_name": "Hrishikesh Gore",
@@ -314,7 +358,7 @@
             "solutions": 0
         },
         {
-            "rank": 15,
+            "rank": 17,
             "user_key": "gh-kokorousaki",
             "name": "kokorousaki",
             "display_name": "こころの在り処",
@@ -336,7 +380,7 @@
             "solutions": 0
         },
         {
-            "rank": 16,
+            "rank": 18,
             "user_key": "gh-pascalerivard",
             "name": "pascalerivard",
             "display_name": "pascalerivard",
@@ -358,7 +402,7 @@
             "solutions": 0
         },
         {
-            "rank": 17,
+            "rank": 19,
             "user_key": "gh-sebastiangrill",
             "name": "sebastiangrill",
             "display_name": "sebastiangrill",
@@ -380,7 +424,7 @@
             "solutions": 0
         },
         {
-            "rank": 18,
+            "rank": 20,
             "user_key": "gh-sissi20",
             "name": "sissi20",
             "display_name": "Iulia Albui",
@@ -402,7 +446,7 @@
             "solutions": 0
         },
         {
-            "rank": 19,
+            "rank": 21,
             "user_key": "fo-surendar",
             "name": "Surendar",
             "display_name": "Surendar",
@@ -424,7 +468,7 @@
             "solutions": 0
         },
         {
-            "rank": 20,
+            "rank": 22,
             "user_key": "fo-edhunter",
             "name": "edhunter",
             "display_name": "Georgi",
@@ -446,7 +490,7 @@
             "solutions": 0
         },
         {
-            "rank": 21,
+            "rank": 23,
             "user_key": "fo-ethantaylor",
             "name": "ethantaylor",
             "display_name": "ethantaylor",
@@ -468,7 +512,29 @@
             "solutions": 0
         },
         {
-            "rank": 22,
+            "rank": 24,
+            "user_key": "fo-lauraharris",
+            "name": "lauraharris",
+            "display_name": "lauraharris",
+            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/l\/e19adc\/120.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=lauraharris",
+            "source": "Forum",
+            "github_login": null,
+            "forum_username": "lauraharris",
+            "points_total": 5,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 5,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 1,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 25,
             "user_key": "fo-tom2026",
             "name": "Tom2026",
             "display_name": "Tom2026",

@@ -7,7 +7,7 @@
     "forum_username": null,
     "period": "2026-12",
     "period_label": "December 2026",
-    "generated_at": "2026-12-07T04:12:24+00:00",
+    "generated_at": "2026-12-08T04:12:53+00:00",
     "points_total": 50,
     "points_github": 50,
     "points_content": 0,
@@ -22,7 +22,7 @@
     "github_issues": [],
     "github_prs": [
         {
-            "title": "Make QPS and Burst of the pod logs\/exec client configurable (PXCO_K8S_CLIENT_QPS, PXCO_K8S_CLIENT_BURST)",
+            "title": "K8SPXC-2070: Make QPS and Burst of the pod exec client configurable",
             "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/pull\/2658",
             "repo": "percona\/percona-xtradb-cluster-operator",
             "date": "2026-12-04",

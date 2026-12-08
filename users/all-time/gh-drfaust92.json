@@ -7,7 +7,7 @@
     "forum_username": null,
     "period": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-12-07T04:12:24+00:00",
+    "generated_at": "2026-12-08T04:12:53+00:00",
     "points_total": 825,
     "points_github": 825,
     "points_content": 0,
@@ -58,7 +58,7 @@
     ],
     "github_prs": [
         {
-            "title": "Shut down gracefully on SIGTERM",
+            "title": "PMM-16098 Shut down gracefully on SIGTERM",
             "url": "https:\/\/github.com\/percona\/mongodb_exporter\/pull\/1432",
             "repo": "percona\/mongodb_exporter",
             "date": "2026-11-28",
