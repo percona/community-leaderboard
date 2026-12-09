@@ -7,20 +7,44 @@
     "forum_username": null,
     "period": "2026-Q4",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-08T04:12:53+00:00",
-    "points_total": 375,
-    "points_github": 375,
+    "generated_at": "2026-12-09T04:13:10+00:00",
+    "points_total": 525,
+    "points_github": 525,
     "points_content": 0,
     "points_forum": 0,
     "issues_created": 0,
-    "prs_created": 12,
-    "prs_merged": 1,
+    "prs_created": 15,
+    "prs_merged": 2,
     "blog_posts": 0,
     "topics_created": 0,
     "replies": 0,
     "solutions": 0,
     "github_issues": [],
     "github_prs": [
+        {
+            "title": "[Automation] [Doc] PCSM-232: feature documentation",
+            "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/146",
+            "repo": "percona\/pcsm-docs",
+            "date": "2026-12-08",
+            "merged": false,
+            "state": "closed"
+        },
+        {
+            "title": "[Automation] [Doc] PCSM-403: feature documentation",
+            "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/142",
+            "repo": "percona\/pcsm-docs",
+            "date": "2026-12-08",
+            "merged": false,
+            "state": "open"
+        },
+        {
+            "title": "[Automation] [Doc] PCSM-401: feature documentation",
+            "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/139",
+            "repo": "percona\/pcsm-docs",
+            "date": "2026-12-08",
+            "merged": false,
+            "state": "closed"
+        },
         {
             "title": "[Automation] [Doc] PCSM-401: feature documentation",
             "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/136",
@@ -51,7 +75,7 @@
             "repo": "percona\/pcsm-docs",
             "date": "2026-12-03",
             "merged": false,
-            "state": "open"
+            "state": "closed"
         },
         {
             "title": "[Automation] [Doc] PCSM-464: feature documentation",
@@ -82,8 +106,8 @@
             "url": "https:\/\/github.com\/percona\/pcsm-docs\/pull\/117",
             "repo": "percona\/pcsm-docs",
             "date": "2026-12-03",
-            "merged": false,
-            "state": "open"
+            "merged": true,
+            "state": "closed"
         },
         {
             "title": "[Doc] PCSM-457: feature documentation",
