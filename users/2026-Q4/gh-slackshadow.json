@@ -7,12 +7,12 @@
     "forum_username": null,
     "period": "2026-Q4",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-10T04:13:10+00:00",
-    "points_total": 310,
-    "points_github": 310,
+    "generated_at": "2026-12-11T04:14:32+00:00",
+    "points_total": 420,
+    "points_github": 420,
     "points_content": 0,
     "points_forum": 0,
-    "issues_created": 31,
+    "issues_created": 42,
     "prs_created": 0,
     "prs_merged": 0,
     "blog_posts": 0,
@@ -20,6 +20,83 @@
     "replies": 0,
     "solutions": 0,
     "github_issues": [
+        {
+            "title": "Validate() returns inverted error message ('should be empty') when replica replication channel has an empty sourcesList",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2678",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Explicitly setting spec.pxc.readinessProbes.initialDelaySeconds: 0 is silently overwritten to 15",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2677",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Setting spec.crVersion below 1.16.0 on an existing cluster fails with forbidden immutable volumeClaimTemplates update",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2676",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "spec.pxc.hookScript stdout matching LAST_LINE prefix blocks updateStatus and SmartUpdate with invalid log format",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2675",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Volatile container-runtime exec ID in reconcileBackupVersion error causes self-sustaining status-update reconcile loop",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2840",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Ordered shutdown stays stuck in state=stopping when the sole remaining ready pod is SECONDARY",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2839",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Setting spec.secrets.users to internal-<cluster>-users appends _ESCAPED keys every reconcile until Secret key validation fails",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2838",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Custom tcpSocket livenessProbe on replset causes StatefulSet validation error and puts cluster in error state",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2837",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Custom tcpSocket readinessProbe on mongos causes StatefulSet validation error and puts cluster in error state",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2836",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Storage autoscaling oscillates CR storage spec indefinitely on a non-expandable StorageClass",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2835",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
+        {
+            "title": "Storage autoscaling triggerResize uses an unlocked MergeFrom patch, overwriting newer user storage requests",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster-operator\/issues\/2674",
+            "repo": "percona\/percona-xtradb-cluster-operator",
+            "date": "2026-12-10",
+            "state": "open"
+        },
         {
             "title": "A zero-size replset keeps replset and cluster status stuck in initializing forever",
             "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2813",

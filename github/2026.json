@@ -2,7 +2,7 @@
     "period": "2026",
     "period_type": "year",
     "period_label": "2026",
-    "generated_at": "2026-12-10T04:13:10+00:00",
+    "generated_at": "2026-12-11T04:14:32+00:00",
     "category": "github",
     "top30": [
         {
@@ -14,13 +14,13 @@
             "profile_url": "\/web\/leaderboard\/profile?github=obs-packaging-automation%5Bbot%5D",
             "github_login": "obs-packaging-automation[bot]",
             "forum_username": null,
-            "points_total": 1900,
-            "points_github": 1900,
+            "points_total": 2000,
+            "points_github": 2000,
             "points_content": 0,
             "points_forum": 0,
             "issues_created": 0,
-            "prs_created": 25,
-            "prs_merged": 17,
+            "prs_created": 26,
+            "prs_merged": 18,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,
@@ -133,6 +133,27 @@
         },
         {
             "rank": 7,
+            "user_key": "gh-slackshadow",
+            "name": "slackshadow",
+            "display_name": "slackshadow",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/313993390?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=slackshadow",
+            "github_login": "slackshadow",
+            "forum_username": null,
+            "points_total": 430,
+            "points_github": 430,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 43,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 8,
             "user_key": "gh-tomas-villagesql",
             "name": "tomas-villagesql",
             "display_name": "Tomas Ulin",
@@ -153,7 +174,7 @@
             "solutions": 0
         },
         {
-            "rank": 8,
+            "rank": 9,
             "user_key": "gh-narmitag",
             "name": "narmitag",
             "display_name": "Neil Armitage",
@@ -174,7 +195,7 @@
             "solutions": 0
         },
         {
-            "rank": 9,
+            "rank": 10,
             "user_key": "gh-bluikko",
             "name": "bluikko",
             "display_name": "bluikko",
@@ -195,7 +216,7 @@
             "solutions": 0
         },
         {
-            "rank": 10,
+            "rank": 11,
             "user_key": "gh-kyriosgn0",
             "name": "KyriosGN0",
             "display_name": "AvivGuiser",
@@ -216,7 +237,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 12,
             "user_key": "gh-yoav-katz",
             "name": "yoav-katz",
             "display_name": "yoav-katz",
@@ -231,27 +252,6 @@
             "issues_created": 5,
             "prs_created": 8,
             "prs_merged": 1,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 12,
-            "user_key": "gh-slackshadow",
-            "name": "slackshadow",
-            "display_name": "slackshadow",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/313993390?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=slackshadow",
-            "github_login": "slackshadow",
-            "forum_username": null,
-            "points_total": 320,
-            "points_github": 320,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 32,
-            "prs_created": 0,
-            "prs_merged": 0,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,

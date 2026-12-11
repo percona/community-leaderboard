@@ -7,7 +7,7 @@
     "forum_username": null,
     "period": "2026-12",
     "period_label": "December 2026",
-    "generated_at": "2026-12-10T04:13:10+00:00",
+    "generated_at": "2026-12-11T04:14:32+00:00",
     "points_total": 25,
     "points_github": 25,
     "points_content": 0,
@@ -22,7 +22,7 @@
     "github_issues": [],
     "github_prs": [
         {
-            "title": "Fix archive_command exiting 0 when pgbackrest archive-push fails",
+            "title": "K8SPG-1276: Fix archive_command exiting 0 when pgbackrest archive-push fails",
             "url": "https:\/\/github.com\/percona\/percona-postgresql-operator\/pull\/1929",
             "repo": "percona\/percona-postgresql-operator",
             "date": "2026-12-09",
