@@ -2,7 +2,7 @@
     "period": "all-time",
     "period_type": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-12-11T04:14:32+00:00",
+    "generated_at": "2026-12-12T04:13:02+00:00",
     "category": "forum",
     "top30": [
         {
@@ -343,6 +343,27 @@
         },
         {
             "rank": 17,
+            "user_key": "fo-yash_daga",
+            "name": "Yash_Daga",
+            "display_name": "Yash Daga",
+            "avatar_url": "https:\/\/forums.percona.com\/user_avatar\/forums.percona.com\/yash_daga\/120\/22569_2.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=Yash_Daga",
+            "github_login": null,
+            "forum_username": "Yash_Daga",
+            "points_total": 66,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 66,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 12,
+            "replies": 3,
+            "solutions": 0
+        },
+        {
+            "rank": 18,
             "user_key": "fo-joshua_sierles",
             "name": "Joshua_Sierles",
             "display_name": "Joshua Sierles",
@@ -363,7 +384,7 @@
             "solutions": 0
         },
         {
-            "rank": 18,
+            "rank": 19,
             "user_key": "fo-ezee",
             "name": "ezee",
             "display_name": "Ezhilan Ulaganathan",
@@ -384,7 +405,7 @@
             "solutions": 1
         },
         {
-            "rank": 19,
+            "rank": 20,
             "user_key": "fo-did16",
             "name": "did16",
             "display_name": "did16",
@@ -402,27 +423,6 @@
             "blog_posts": 0,
             "topics_created": 12,
             "replies": 1,
-            "solutions": 0
-        },
-        {
-            "rank": 20,
-            "user_key": "fo-yash_daga",
-            "name": "Yash_Daga",
-            "display_name": "Yash Daga",
-            "avatar_url": "https:\/\/forums.percona.com\/user_avatar\/forums.percona.com\/yash_daga\/120\/22569_2.png",
-            "profile_url": "\/web\/leaderboard\/profile?forum=Yash_Daga",
-            "github_login": null,
-            "forum_username": "Yash_Daga",
-            "points_total": 61,
-            "points_github": 0,
-            "points_content": 0,
-            "points_forum": 61,
-            "issues_created": 0,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 11,
-            "replies": 3,
             "solutions": 0
         },
         {

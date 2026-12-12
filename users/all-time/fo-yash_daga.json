@@ -7,16 +7,16 @@
     "forum_username": "Yash_Daga",
     "period": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-12-11T04:14:32+00:00",
-    "points_total": 61,
+    "generated_at": "2026-12-12T04:13:02+00:00",
+    "points_total": 66,
     "points_github": 0,
     "points_content": 0,
-    "points_forum": 61,
+    "points_forum": 66,
     "issues_created": 0,
     "prs_created": 0,
     "prs_merged": 0,
     "blog_posts": 0,
-    "topics_created": 11,
+    "topics_created": 12,
     "replies": 3,
     "solutions": 0,
     "github_issues": [],
@@ -77,6 +77,11 @@
             "title": "What is the recommended way to rotate vault token for mysql?",
             "url": "https:\/\/forums.percona.com\/t\/what-is-the-recommended-way-to-rotate-vault-token-for-mysql",
             "date": "2026-06-02"
+        },
+        {
+            "title": "PXC 8.0.42 + keyring_vault: brief Vault\/DNS outage at startup leaves binlog encryption unrecoverable (MY-013362). Cause traced to keyring_vault reporting failed reads as \"key not found\"",
+            "url": "https:\/\/forums.percona.com\/t\/pxc-8-0-42-keyring-vault-brief-vault-dns-outage-at-startup-leaves-binlog-encryption-unrecoverable-my-013362-cause-traced-to-keyring-vault-reporting-failed-reads-as-key-not-found",
+            "date": "2026-12-11"
         }
     ],
     "forum_replies": [

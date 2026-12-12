@@ -7,14 +7,14 @@
     "forum_username": null,
     "period": "2026",
     "period_label": "2026",
-    "generated_at": "2026-11-18T04:12:34+00:00",
-    "points_total": 135,
-    "points_github": 135,
+    "generated_at": "2026-12-12T04:13:02+00:00",
+    "points_total": 235,
+    "points_github": 235,
     "points_content": 0,
     "points_forum": 0,
     "issues_created": 1,
-    "prs_created": 2,
-    "prs_merged": 1,
+    "prs_created": 3,
+    "prs_merged": 2,
     "blog_posts": 0,
     "topics_created": 0,
     "replies": 0,
@@ -30,12 +30,20 @@
     ],
     "github_prs": [
         {
+            "title": "K8SPSMDB-1782: Support Azure Workload Identity for backup storage",
+            "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/pull\/2844",
+            "repo": "percona\/percona-server-mongodb-operator",
+            "date": "2026-12-11",
+            "merged": false,
+            "state": "open"
+        },
+        {
             "title": "PBM-1807: Support Azure workflow identity for storage",
             "url": "https:\/\/github.com\/percona\/percona-backup-mongodb\/pull\/1383",
             "repo": "percona\/percona-backup-mongodb",
             "date": "2026-09-24",
-            "merged": false,
-            "state": "open"
+            "merged": true,
+            "state": "closed"
         },
         {
             "title": "K8SPSMDB-1830: Support AZURE_STORAGE_CONNECTION_STRING in Azure backup credentials",

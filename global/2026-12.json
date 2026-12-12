@@ -2,7 +2,7 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-11T04:14:32+00:00",
+    "generated_at": "2026-12-12T04:13:02+00:00",
     "category": "global",
     "top30": [
         {
@@ -73,6 +73,28 @@
         },
         {
             "rank": 4,
+            "user_key": "gh-bvwells",
+            "name": "bvwells",
+            "display_name": "Ben Wells",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/22873967?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=bvwells",
+            "source": "GitHub",
+            "github_login": "bvwells",
+            "forum_username": null,
+            "points_total": 100,
+            "points_github": 100,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 1,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 5,
             "user_key": "gh-pcimring",
             "name": "pcimring",
             "display_name": "Peter Cimring",
@@ -94,7 +116,7 @@
             "solutions": 0
         },
         {
-            "rank": 5,
+            "rank": 6,
             "user_key": "gh-danielosuntoyinbo",
             "name": "DanielOsuntoyinbo",
             "display_name": "DanielOsuntoyinbo",
@@ -116,7 +138,7 @@
             "solutions": 0
         },
         {
-            "rank": 6,
+            "rank": 7,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -138,7 +160,7 @@
             "solutions": 0
         },
         {
-            "rank": 7,
+            "rank": 8,
             "user_key": "gh-shamimshahraeini",
             "name": "ShamimShahraeini",
             "display_name": "ShamimShahraeini",
@@ -160,7 +182,7 @@
             "solutions": 0
         },
         {
-            "rank": 8,
+            "rank": 9,
             "user_key": "gh-ahirreddy",
             "name": "ahirreddy",
             "display_name": "Ahir Reddy",
@@ -182,7 +204,7 @@
             "solutions": 0
         },
         {
-            "rank": 9,
+            "rank": 10,
             "user_key": "gh-ayushslg",
             "name": "ayushslg",
             "display_name": "Ayush Tiwari",
@@ -204,7 +226,7 @@
             "solutions": 0
         },
         {
-            "rank": 10,
+            "rank": 11,
             "user_key": "gh-joncbenderkh",
             "name": "joncbenderkh",
             "display_name": "joncbenderkh",
@@ -226,7 +248,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 12,
             "user_key": "gh-lofoneh",
             "name": "lofoneh",
             "display_name": "Jeffery Lofoneh Asamani",
@@ -248,7 +270,7 @@
             "solutions": 0
         },
         {
-            "rank": 12,
+            "rank": 13,
             "user_key": "gh-autokctrl-team",
             "name": "autokctrl-team",
             "display_name": "Autokctrl",
@@ -270,7 +292,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 14,
             "user_key": "gh-jasonchenzhou",
             "name": "jasonchenzhou",
             "display_name": "Chen Zhou",
@@ -292,7 +314,7 @@
             "solutions": 0
         },
         {
-            "rank": 14,
+            "rank": 15,
             "user_key": "gh-zvlb",
             "name": "zvlb",
             "display_name": "Vladimir",
@@ -314,7 +336,7 @@
             "solutions": 0
         },
         {
-            "rank": 15,
+            "rank": 16,
             "user_key": "gh-briancmaloney",
             "name": "BrianCMaloney",
             "display_name": "BrianCMaloney",
@@ -336,7 +358,7 @@
             "solutions": 0
         },
         {
-            "rank": 16,
+            "rank": 17,
             "user_key": "gh-chandanshukla1989",
             "name": "chandanshukla1989",
             "display_name": "chandanshukla1989",
@@ -358,7 +380,7 @@
             "solutions": 0
         },
         {
-            "rank": 17,
+            "rank": 18,
             "user_key": "gh-dtminnaar",
             "name": "dtminnaar",
             "display_name": "Du Toit Minnaar",
@@ -380,7 +402,7 @@
             "solutions": 0
         },
         {
-            "rank": 18,
+            "rank": 19,
             "user_key": "gh-gheorghitamutu",
             "name": "gheorghitamutu",
             "display_name": "Gheorghiță Mutu",
@@ -402,7 +424,7 @@
             "solutions": 0
         },
         {
-            "rank": 19,
+            "rank": 20,
             "user_key": "gh-ifaizk5",
             "name": "ifaizk5",
             "display_name": "Faiz Khan",
@@ -424,7 +446,7 @@
             "solutions": 0
         },
         {
-            "rank": 20,
+            "rank": 21,
             "user_key": "gh-jinpark-do",
             "name": "jinpark-do",
             "display_name": "jinpark-do",
@@ -446,7 +468,7 @@
             "solutions": 0
         },
         {
-            "rank": 21,
+            "rank": 22,
             "user_key": "gh-marcelohpf",
             "name": "marcelohpf",
             "display_name": "Marcelo HP Ferreira",
@@ -468,7 +490,7 @@
             "solutions": 0
         },
         {
-            "rank": 22,
+            "rank": 23,
             "user_key": "gh-maximepoulin-hl",
             "name": "maximepoulin-hl",
             "display_name": "Maxime Poulin",
@@ -490,7 +512,7 @@
             "solutions": 0
         },
         {
-            "rank": 23,
+            "rank": 24,
             "user_key": "gh-mvreadyset",
             "name": "mvreadyset",
             "display_name": "mvreadyset",
@@ -512,7 +534,7 @@
             "solutions": 0
         },
         {
-            "rank": 24,
+            "rank": 25,
             "user_key": "gh-pcbeingused33",
             "name": "pcbeingused33",
             "display_name": "Alex Castillo González",
@@ -534,7 +556,7 @@
             "solutions": 0
         },
         {
-            "rank": 25,
+            "rank": 26,
             "user_key": "gh-pingxin403",
             "name": "pingxin403",
             "display_name": "hyp",
@@ -556,7 +578,29 @@
             "solutions": 0
         },
         {
-            "rank": 26,
+            "rank": 27,
+            "user_key": "gh-ravisingal",
+            "name": "ravisingal",
+            "display_name": "Ravi Singal",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/62086374?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=ravisingal",
+            "source": "GitHub",
+            "github_login": "ravisingal",
+            "forum_username": null,
+            "points_total": 25,
+            "points_github": 25,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 1,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 28,
             "user_key": "gh-whitechocola",
             "name": "WhiteChocola",
             "display_name": "WhiteChocola",
@@ -578,7 +622,7 @@
             "solutions": 0
         },
         {
-            "rank": 27,
+            "rank": 29,
             "user_key": "gh-diogoavsantos",
             "name": "diogoavsantos",
             "display_name": "diogoavsantos",
@@ -600,7 +644,7 @@
             "solutions": 0
         },
         {
-            "rank": 28,
+            "rank": 30,
             "user_key": "gh-hrishikeshgore1616",
             "name": "hrishikeshgore1616",
             "display_name": "Hrishikesh Gore",
@@ -608,50 +652,6 @@
             "profile_url": "\/web\/leaderboard\/profile?github=hrishikeshgore1616",
             "source": "GitHub",
             "github_login": "hrishikeshgore1616",
-            "forum_username": null,
-            "points_total": 10,
-            "points_github": 10,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 1,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 29,
-            "user_key": "gh-kokorousaki",
-            "name": "kokorousaki",
-            "display_name": "こころの在り処",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/87707351?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=kokorousaki",
-            "source": "GitHub",
-            "github_login": "kokorousaki",
-            "forum_username": null,
-            "points_total": 10,
-            "points_github": 10,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 1,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 30,
-            "user_key": "gh-pascalerivard",
-            "name": "pascalerivard",
-            "display_name": "pascalerivard",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/57641349?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=pascalerivard",
-            "source": "GitHub",
-            "github_login": "pascalerivard",
             "forum_username": null,
             "points_total": 10,
             "points_github": 10,
