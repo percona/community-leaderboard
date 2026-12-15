@@ -2,7 +2,7 @@
     "period": "2026",
     "period_type": "year",
     "period_label": "2026",
-    "generated_at": "2026-12-14T04:11:25+00:00",
+    "generated_at": "2026-12-15T04:13:42+00:00",
     "category": "forum",
     "top30": [
         {
@@ -112,6 +112,27 @@
         },
         {
             "rank": 6,
+            "user_key": "fo-ipcmlr",
+            "name": "ipcmlr",
+            "display_name": "ipcmlr",
+            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/i\/df705f\/120.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=ipcmlr",
+            "github_login": null,
+            "forum_username": "ipcmlr",
+            "points_total": 25,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 25,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 5,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 7,
             "user_key": "fo-daniel_osuntoyinbo",
             "name": "Daniel_Osuntoyinbo",
             "display_name": "Daniel Osuntoyinbo",
@@ -132,7 +153,7 @@
             "solutions": 0
         },
         {
-            "rank": 7,
+            "rank": 8,
             "user_key": "fo-dogs_cute",
             "name": "dogs_Cute",
             "display_name": "dogs Cute",
@@ -153,7 +174,7 @@
             "solutions": 0
         },
         {
-            "rank": 8,
+            "rank": 9,
             "user_key": "fo-nitu",
             "name": "nitu",
             "display_name": "nitu",
@@ -161,27 +182,6 @@
             "profile_url": "\/web\/leaderboard\/profile?forum=nitu",
             "github_login": null,
             "forum_username": "nitu",
-            "points_total": 20,
-            "points_github": 0,
-            "points_content": 0,
-            "points_forum": 20,
-            "issues_created": 0,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 4,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 9,
-            "user_key": "fo-ipcmlr",
-            "name": "ipcmlr",
-            "display_name": "ipcmlr",
-            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/i\/df705f\/120.png",
-            "profile_url": "\/web\/leaderboard\/profile?forum=ipcmlr",
-            "github_login": null,
-            "forum_username": "ipcmlr",
             "points_total": 20,
             "points_github": 0,
             "points_content": 0,

@@ -2,7 +2,7 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-14T04:11:25+00:00",
+    "generated_at": "2026-12-15T04:13:42+00:00",
     "category": "global",
     "top30": [
         {
@@ -73,6 +73,28 @@
         },
         {
             "rank": 4,
+            "user_key": "gh-zvlb",
+            "name": "zvlb",
+            "display_name": "Vladimir",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/31961982?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=zvlb",
+            "source": "GitHub",
+            "github_login": "zvlb",
+            "forum_username": null,
+            "points_total": 125,
+            "points_github": 125,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 2,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 5,
             "user_key": "gh-bvwells",
             "name": "bvwells",
             "display_name": "Ben Wells",
@@ -94,7 +116,7 @@
             "solutions": 0
         },
         {
-            "rank": 5,
+            "rank": 6,
             "user_key": "gh-pcimring",
             "name": "pcimring",
             "display_name": "Peter Cimring",
@@ -116,7 +138,7 @@
             "solutions": 0
         },
         {
-            "rank": 6,
+            "rank": 7,
             "user_key": "gh-danielosuntoyinbo",
             "name": "DanielOsuntoyinbo",
             "display_name": "DanielOsuntoyinbo",
@@ -138,7 +160,7 @@
             "solutions": 0
         },
         {
-            "rank": 7,
+            "rank": 8,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -160,7 +182,7 @@
             "solutions": 0
         },
         {
-            "rank": 8,
+            "rank": 9,
             "user_key": "gh-shamimshahraeini",
             "name": "ShamimShahraeini",
             "display_name": "ShamimShahraeini",
@@ -182,7 +204,7 @@
             "solutions": 0
         },
         {
-            "rank": 9,
+            "rank": 10,
             "user_key": "gh-ahirreddy",
             "name": "ahirreddy",
             "display_name": "Ahir Reddy",
@@ -204,7 +226,7 @@
             "solutions": 0
         },
         {
-            "rank": 10,
+            "rank": 11,
             "user_key": "gh-ayushslg",
             "name": "ayushslg",
             "display_name": "Ayush Tiwari",
@@ -226,7 +248,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 12,
             "user_key": "gh-joncbenderkh",
             "name": "joncbenderkh",
             "display_name": "joncbenderkh",
@@ -248,7 +270,7 @@
             "solutions": 0
         },
         {
-            "rank": 12,
+            "rank": 13,
             "user_key": "gh-lofoneh",
             "name": "lofoneh",
             "display_name": "Jeffery Lofoneh Asamani",
@@ -270,7 +292,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 14,
             "user_key": "gh-autokctrl-team",
             "name": "autokctrl-team",
             "display_name": "Autokctrl",
@@ -292,7 +314,7 @@
             "solutions": 0
         },
         {
-            "rank": 14,
+            "rank": 15,
             "user_key": "gh-jasonchenzhou",
             "name": "jasonchenzhou",
             "display_name": "Chen Zhou",
@@ -300,28 +322,6 @@
             "profile_url": "\/web\/leaderboard\/profile?github=jasonchenzhou",
             "source": "GitHub",
             "github_login": "jasonchenzhou",
-            "forum_username": null,
-            "points_total": 50,
-            "points_github": 50,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 2,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 15,
-            "user_key": "gh-zvlb",
-            "name": "zvlb",
-            "display_name": "Vladimir",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/31961982?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=zvlb",
-            "source": "GitHub",
-            "github_login": "zvlb",
             "forum_username": null,
             "points_total": 50,
             "points_github": 50,
