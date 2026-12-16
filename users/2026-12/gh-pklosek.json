@@ -1,0 +1,37 @@
+{
+    "user_key": "gh-pklosek",
+    "display_name": "pklosek",
+    "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/13186036?v=4",
+    "profile_url": "\/web\/leaderboard\/profile?github=pklosek",
+    "github_login": "pklosek",
+    "forum_username": null,
+    "period": "2026-12",
+    "period_label": "December 2026",
+    "generated_at": "2026-12-16T04:13:17+00:00",
+    "points_total": 25,
+    "points_github": 25,
+    "points_content": 0,
+    "points_forum": 0,
+    "issues_created": 0,
+    "prs_created": 1,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 0,
+    "solutions": 0,
+    "github_issues": [],
+    "github_prs": [
+        {
+            "title": "PXC-5470 [8.4] Applier waits forever for a record lock granted to a local transaction",
+            "url": "https:\/\/github.com\/percona\/percona-xtradb-cluster\/pull\/2429",
+            "repo": "percona\/percona-xtradb-cluster",
+            "date": "2026-12-15",
+            "merged": false,
+            "state": "open"
+        }
+    ],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [],
+    "forum_solutions": []
+}
