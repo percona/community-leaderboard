@@ -7,7 +7,7 @@
     "forum_username": null,
     "period": "2026",
     "period_label": "2026",
-    "generated_at": "2026-12-17T04:13:17+00:00",
+    "generated_at": "2026-12-18T04:13:18+00:00",
     "points_total": 430,
     "points_github": 430,
     "points_content": 0,
@@ -32,7 +32,7 @@
             "url": "https:\/\/github.com\/percona\/percona-server-mongodb-operator\/issues\/2278",
             "repo": "percona\/percona-server-mongodb-operator",
             "date": "2026-03-09",
-            "state": "open"
+            "state": "closed"
         },
         {
             "title": "Add ExternalDNS annotation support for exposed Services",

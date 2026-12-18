@@ -7,14 +7,14 @@
     "forum_username": null,
     "period": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-12-17T04:13:17+00:00",
-    "points_total": 375,
-    "points_github": 375,
+    "generated_at": "2026-12-18T04:13:18+00:00",
+    "points_total": 450,
+    "points_github": 450,
     "points_content": 0,
     "points_forum": 0,
     "issues_created": 0,
     "prs_created": 6,
-    "prs_merged": 3,
+    "prs_merged": 4,
     "blog_posts": 0,
     "topics_created": 0,
     "replies": 0,
@@ -22,12 +22,12 @@
     "github_issues": [],
     "github_prs": [
         {
-            "title": "release-notes: Fix version",
+            "title": "docs\/encrypt-traffic: Fix links",
             "url": "https:\/\/github.com\/percona\/pxc-docs\/pull\/413",
             "repo": "percona\/pxc-docs",
             "date": "2026-12-13",
-            "merged": false,
-            "state": "open"
+            "merged": true,
+            "state": "closed"
         },
         {
             "title": "PMM-15559: Netstat TCP counters use rate()",
