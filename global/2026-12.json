@@ -2,7 +2,7 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-18T04:13:18+00:00",
+    "generated_at": "2026-12-19T04:13:25+00:00",
     "category": "global",
     "top30": [
         {
@@ -403,6 +403,28 @@
         },
         {
             "rank": 19,
+            "user_key": "gh-apoolla114",
+            "name": "apoolla114",
+            "display_name": "apoolla114",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/126349098?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=apoolla114",
+            "source": "GitHub",
+            "github_login": "apoolla114",
+            "forum_username": null,
+            "points_total": 30,
+            "points_github": 30,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 3,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 20,
             "user_key": "gh-briancmaloney",
             "name": "BrianCMaloney",
             "display_name": "BrianCMaloney",
@@ -424,7 +446,7 @@
             "solutions": 0
         },
         {
-            "rank": 20,
+            "rank": 21,
             "user_key": "gh-adeelirshad512",
             "name": "adeelirshad512",
             "display_name": "Adeel Irshad",
@@ -446,7 +468,7 @@
             "solutions": 0
         },
         {
-            "rank": 21,
+            "rank": 22,
             "user_key": "gh-chandanshukla1989",
             "name": "chandanshukla1989",
             "display_name": "chandanshukla1989",
@@ -468,7 +490,7 @@
             "solutions": 0
         },
         {
-            "rank": 22,
+            "rank": 23,
             "user_key": "gh-dbafurushima",
             "name": "dbafurushima",
             "display_name": "Carlos Furushima",
@@ -490,7 +512,7 @@
             "solutions": 0
         },
         {
-            "rank": 23,
+            "rank": 24,
             "user_key": "gh-dtminnaar",
             "name": "dtminnaar",
             "display_name": "Du Toit Minnaar",
@@ -512,7 +534,7 @@
             "solutions": 0
         },
         {
-            "rank": 24,
+            "rank": 25,
             "user_key": "gh-gheorghitamutu",
             "name": "gheorghitamutu",
             "display_name": "Gheorghiță Mutu",
@@ -534,7 +556,7 @@
             "solutions": 0
         },
         {
-            "rank": 25,
+            "rank": 26,
             "user_key": "gh-ifaizk5",
             "name": "ifaizk5",
             "display_name": "Faiz Khan",
@@ -556,7 +578,7 @@
             "solutions": 0
         },
         {
-            "rank": 26,
+            "rank": 27,
             "user_key": "gh-jinpark-do",
             "name": "jinpark-do",
             "display_name": "jinpark-do",
@@ -578,7 +600,7 @@
             "solutions": 0
         },
         {
-            "rank": 27,
+            "rank": 28,
             "user_key": "gh-marcelohpf",
             "name": "marcelohpf",
             "display_name": "Marcelo HP Ferreira",
@@ -600,7 +622,7 @@
             "solutions": 0
         },
         {
-            "rank": 28,
+            "rank": 29,
             "user_key": "gh-maximepoulin-hl",
             "name": "maximepoulin-hl",
             "display_name": "Maxime Poulin",
@@ -622,7 +644,7 @@
             "solutions": 0
         },
         {
-            "rank": 29,
+            "rank": 30,
             "user_key": "gh-mvreadyset",
             "name": "mvreadyset",
             "display_name": "mvreadyset",
@@ -630,28 +652,6 @@
             "profile_url": "\/web\/leaderboard\/profile?github=mvreadyset",
             "source": "GitHub",
             "github_login": "mvreadyset",
-            "forum_username": null,
-            "points_total": 25,
-            "points_github": 25,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 1,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 30,
-            "user_key": "gh-pcbeingused33",
-            "name": "pcbeingused33",
-            "display_name": "Alex Castillo González",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/82875882?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=pcbeingused33",
-            "source": "GitHub",
-            "github_login": "pcbeingused33",
             "forum_username": null,
             "points_total": 25,
             "points_github": 25,

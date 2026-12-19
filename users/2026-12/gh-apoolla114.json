@@ -1,0 +1,50 @@
+{
+    "user_key": "gh-apoolla114",
+    "display_name": "apoolla114",
+    "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/126349098?v=4",
+    "profile_url": "\/web\/leaderboard\/profile?github=apoolla114",
+    "github_login": "apoolla114",
+    "forum_username": null,
+    "period": "2026-12",
+    "period_label": "December 2026",
+    "generated_at": "2026-12-19T04:13:25+00:00",
+    "points_total": 30,
+    "points_github": 30,
+    "points_content": 0,
+    "points_forum": 0,
+    "issues_created": 3,
+    "prs_created": 0,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 0,
+    "solutions": 0,
+    "github_issues": [
+        {
+            "title": "StandbyLagging condition not raised despite replication lag",
+            "url": "https:\/\/github.com\/percona\/percona-postgresql-operator\/issues\/1946",
+            "repo": "percona\/percona-postgresql-operator",
+            "date": "2026-12-18",
+            "state": "open"
+        },
+        {
+            "title": "Dual-writable window after streaming standby promotion",
+            "url": "https:\/\/github.com\/percona\/percona-postgresql-operator\/issues\/1945",
+            "repo": "percona\/percona-postgresql-operator",
+            "date": "2026-12-18",
+            "state": "open"
+        },
+        {
+            "title": "Failed\/invalid PerconaPGRestore leaves cluster at zero instances",
+            "url": "https:\/\/github.com\/percona\/percona-postgresql-operator\/issues\/1944",
+            "repo": "percona\/percona-postgresql-operator",
+            "date": "2026-12-18",
+            "state": "open"
+        }
+    ],
+    "github_prs": [],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [],
+    "forum_solutions": []
+}
