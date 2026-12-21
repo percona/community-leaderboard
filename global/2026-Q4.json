@@ -2,7 +2,7 @@
     "period": "2026-Q4",
     "period_type": "quarter",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-20T04:12:31+00:00",
+    "generated_at": "2026-12-21T04:12:03+00:00",
     "category": "global",
     "top30": [
         {
@@ -315,6 +315,28 @@
         },
         {
             "rank": 15,
+            "user_key": "gh-bwitt",
+            "name": "bwitt",
+            "display_name": "Brian Witt",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1031504?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=bwitt",
+            "source": "GitHub",
+            "github_login": "bwitt",
+            "forum_username": null,
+            "points_total": 150,
+            "points_github": 150,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 6,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 16,
             "user_key": "gh-lennonka",
             "name": "Lennonka",
             "display_name": "Lena Ansorge",
@@ -336,7 +358,7 @@
             "solutions": 0
         },
         {
-            "rank": 16,
+            "rank": 17,
             "user_key": "gh-danielosuntoyinbo",
             "name": "DanielOsuntoyinbo",
             "display_name": "DanielOsuntoyinbo",
@@ -358,7 +380,7 @@
             "solutions": 0
         },
         {
-            "rank": 17,
+            "rank": 18,
             "user_key": "gh-shryukgrandhi",
             "name": "ShryukGrandhi",
             "display_name": "ShryukGrandhi",
@@ -380,7 +402,7 @@
             "solutions": 0
         },
         {
-            "rank": 18,
+            "rank": 19,
             "user_key": "gh-arekborucki",
             "name": "arekborucki",
             "display_name": "Arek Borucki",
@@ -402,7 +424,7 @@
             "solutions": 0
         },
         {
-            "rank": 19,
+            "rank": 20,
             "user_key": "gh-zvlb",
             "name": "zvlb",
             "display_name": "Vladimir",
@@ -424,7 +446,7 @@
             "solutions": 0
         },
         {
-            "rank": 20,
+            "rank": 21,
             "user_key": "gh-kaivalyamdabhadkar",
             "name": "KaivalyaMDabhadkar",
             "display_name": "KaivalyaMDabhadkar",
@@ -446,7 +468,7 @@
             "solutions": 0
         },
         {
-            "rank": 21,
+            "rank": 22,
             "user_key": "gh-tompson",
             "name": "tompson",
             "display_name": "Thomas Einwaller",
@@ -468,7 +490,7 @@
             "solutions": 0
         },
         {
-            "rank": 22,
+            "rank": 23,
             "user_key": "bl-agita-jaunzeme",
             "name": "Agita Jaunzeme",
             "display_name": "Agita Jaunzeme",
@@ -490,7 +512,7 @@
             "solutions": 0
         },
         {
-            "rank": 23,
+            "rank": 24,
             "user_key": "gh-agnesnm",
             "name": "AgnesNM",
             "display_name": "Agnes Nduta",
@@ -512,7 +534,7 @@
             "solutions": 0
         },
         {
-            "rank": 24,
+            "rank": 25,
             "user_key": "bl-aslan-akhmetov",
             "name": "Aslan Akhmetov",
             "display_name": "Aslan Akhmetov",
@@ -534,7 +556,7 @@
             "solutions": 0
         },
         {
-            "rank": 25,
+            "rank": 26,
             "user_key": "gh-busayo-ojo",
             "name": "Busayo-ojo",
             "display_name": "Busayo Ojo",
@@ -556,7 +578,7 @@
             "solutions": 0
         },
         {
-            "rank": 26,
+            "rank": 27,
             "user_key": "bl-haifeng-cheng",
             "name": "Haifeng Cheng",
             "display_name": "Haifeng Cheng",
@@ -578,7 +600,7 @@
             "solutions": 0
         },
         {
-            "rank": 27,
+            "rank": 28,
             "user_key": "gh-haifengcheng-chengdu",
             "name": "HaifengCheng-chengdu",
             "display_name": "Haifeng Cheng",
@@ -600,7 +622,7 @@
             "solutions": 0
         },
         {
-            "rank": 28,
+            "rank": 29,
             "user_key": "bl-isobel-smith",
             "name": "Isobel Smith",
             "display_name": "Isobel Smith",
@@ -622,7 +644,7 @@
             "solutions": 0
         },
         {
-            "rank": 29,
+            "rank": 30,
             "user_key": "gh-izzysmith",
             "name": "IzzySmith",
             "display_name": "Isobel Smith ",
@@ -639,28 +661,6 @@
             "prs_created": 1,
             "prs_merged": 1,
             "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 30,
-            "user_key": "bl-jack-vansickle",
-            "name": "Jack VanSickle",
-            "display_name": "Jack VanSickle",
-            "avatar_url": null,
-            "profile_url": "\/web\/leaderboard\/profile?blog=Jack+VanSickle",
-            "source": "Blog",
-            "github_login": null,
-            "forum_username": null,
-            "points_total": 100,
-            "points_github": 0,
-            "points_content": 100,
-            "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 1,
             "topics_created": 0,
             "replies": 0,
             "solutions": 0

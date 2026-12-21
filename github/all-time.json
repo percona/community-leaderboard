@@ -2,7 +2,7 @@
     "period": "all-time",
     "period_type": "all-time",
     "period_label": "All Time",
-    "generated_at": "2026-12-20T04:12:31+00:00",
+    "generated_at": "2026-12-21T04:12:03+00:00",
     "category": "github",
     "top30": [
         {
@@ -532,27 +532,6 @@
         },
         {
             "rank": 26,
-            "user_key": "gh-autokctrl-team",
-            "name": "autokctrl-team",
-            "display_name": "Autokctrl",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/270182909?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=autokctrl-team",
-            "github_login": "autokctrl-team",
-            "forum_username": null,
-            "points_total": 300,
-            "points_github": 300,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 20,
-            "prs_created": 1,
-            "prs_merged": 1,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 27,
             "user_key": "gh-t-yrka",
             "name": "t-yrka",
             "display_name": "t-yrka",
@@ -573,7 +552,7 @@
             "solutions": 0
         },
         {
-            "rank": 28,
+            "rank": 27,
             "user_key": "gh-japinli",
             "name": "japinli",
             "display_name": "Japin Li",
@@ -594,7 +573,7 @@
             "solutions": 0
         },
         {
-            "rank": 29,
+            "rank": 28,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -615,13 +594,34 @@
             "solutions": 0
         },
         {
-            "rank": 30,
+            "rank": 29,
             "user_key": "gh-aidiew",
             "name": "AidieW",
             "display_name": "AidieW",
             "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/101553366?v=4",
             "profile_url": "\/web\/leaderboard\/profile?github=AidieW",
             "github_login": "AidieW",
+            "forum_username": null,
+            "points_total": 300,
+            "points_github": 300,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 3,
+            "prs_merged": 3,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 30,
+            "user_key": "gh-dratushnyy",
+            "name": "dratushnyy",
+            "display_name": "Dmitry Ratushnyy",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/700982?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=dratushnyy",
+            "github_login": "dratushnyy",
             "forum_username": null,
             "points_total": 300,
             "points_github": 300,
