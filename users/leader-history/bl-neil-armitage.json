@@ -1,12 +1,12 @@
 {
     "user_key": "bl-neil-armitage",
-    "generated_at": "2026-12-21T04:12:03+00:00",
+    "generated_at": "2026-12-22T04:12:59+00:00",
     "summit_periods": [
         {
             "period_key": "2026-Q4",
             "period_label": "Q4 2026",
             "period_type": "quarter",
-            "rank": 9
+            "rank": 10
         }
     ]
 }

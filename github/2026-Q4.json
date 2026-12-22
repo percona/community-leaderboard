@@ -2,7 +2,7 @@
     "period": "2026-Q4",
     "period_type": "quarter",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-21T04:12:03+00:00",
+    "generated_at": "2026-12-22T04:12:59+00:00",
     "category": "github",
     "top30": [
         {
@@ -175,6 +175,27 @@
         },
         {
             "rank": 9,
+            "user_key": "gh-bwitt",
+            "name": "bwitt",
+            "display_name": "Brian Witt",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1031504?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=bwitt",
+            "github_login": "bwitt",
+            "forum_username": null,
+            "points_total": 225,
+            "points_github": 225,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 6,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 10,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -195,7 +216,7 @@
             "solutions": 0
         },
         {
-            "rank": 10,
+            "rank": 11,
             "user_key": "gh-aidiew",
             "name": "AidieW",
             "display_name": "AidieW",
@@ -216,7 +237,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 12,
             "user_key": "gh-bvwells",
             "name": "bvwells",
             "display_name": "Ben Wells",
@@ -237,7 +258,7 @@
             "solutions": 0
         },
         {
-            "rank": 12,
+            "rank": 13,
             "user_key": "gh-btriller",
             "name": "btriller",
             "display_name": "Bastian Triller",
@@ -258,7 +279,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 14,
             "user_key": "gh-joncbenderkh",
             "name": "joncbenderkh",
             "display_name": "joncbenderkh",
@@ -273,27 +294,6 @@
             "issues_created": 2,
             "prs_created": 3,
             "prs_merged": 1,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 14,
-            "user_key": "gh-bwitt",
-            "name": "bwitt",
-            "display_name": "Brian Witt",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/1031504?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=bwitt",
-            "github_login": "bwitt",
-            "forum_username": null,
-            "points_total": 150,
-            "points_github": 150,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 0,
-            "prs_created": 6,
-            "prs_merged": 0,
             "blog_posts": 0,
             "topics_created": 0,
             "replies": 0,
