@@ -2,7 +2,7 @@
     "period": "2026",
     "period_type": "year",
     "period_label": "2026",
-    "generated_at": "2026-12-22T04:12:59+00:00",
+    "generated_at": "2026-12-23T04:13:21+00:00",
     "category": "forum",
     "top30": [
         {
@@ -196,6 +196,27 @@
         },
         {
             "rank": 10,
+            "user_key": "fo-yeruchom",
+            "name": "Yeruchom",
+            "display_name": "Yeruchom",
+            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/y\/3bc359\/120.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=Yeruchom",
+            "github_login": null,
+            "forum_username": "Yeruchom",
+            "points_total": 22,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 22,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 4,
+            "replies": 1,
+            "solutions": 0
+        },
+        {
+            "rank": 11,
             "user_key": "fo-nitu",
             "name": "nitu",
             "display_name": "nitu",
@@ -216,7 +237,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 12,
             "user_key": "fo-fabriciopedrosojorge",
             "name": "FabricioPedrosoJorge",
             "display_name": "FabricioPedrosoJorge",
@@ -237,7 +258,7 @@
             "solutions": 0
         },
         {
-            "rank": 12,
+            "rank": 13,
             "user_key": "fo-naresh9999",
             "name": "Naresh9999",
             "display_name": "Naresh9999",
@@ -258,7 +279,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 14,
             "user_key": "fo-pravata_dash",
             "name": "pravata_dash",
             "display_name": "pravata dash",
@@ -279,7 +300,7 @@
             "solutions": 0
         },
         {
-            "rank": 14,
+            "rank": 15,
             "user_key": "fo-ethantaylor",
             "name": "ethantaylor",
             "display_name": "ethantaylor",
@@ -300,7 +321,7 @@
             "solutions": 0
         },
         {
-            "rank": 15,
+            "rank": 16,
             "user_key": "fo-lalit_choudhary",
             "name": "Lalit_Choudhary",
             "display_name": "Lalit Choudhary",
@@ -308,27 +329,6 @@
             "profile_url": "\/web\/leaderboard\/profile?forum=Lalit_Choudhary",
             "github_login": null,
             "forum_username": "Lalit_Choudhary",
-            "points_total": 17,
-            "points_github": 0,
-            "points_content": 0,
-            "points_forum": 17,
-            "issues_created": 0,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 3,
-            "replies": 1,
-            "solutions": 0
-        },
-        {
-            "rank": 16,
-            "user_key": "fo-yeruchom",
-            "name": "Yeruchom",
-            "display_name": "Yeruchom",
-            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/y\/3bc359\/120.png",
-            "profile_url": "\/web\/leaderboard\/profile?forum=Yeruchom",
-            "github_login": null,
-            "forum_username": "Yeruchom",
             "points_total": 17,
             "points_github": 0,
             "points_content": 0,

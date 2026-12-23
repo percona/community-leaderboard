@@ -7,16 +7,16 @@
     "forum_username": "Yeruchom",
     "period": "2026",
     "period_label": "2026",
-    "generated_at": "2026-12-22T04:12:59+00:00",
-    "points_total": 17,
+    "generated_at": "2026-12-23T04:13:21+00:00",
+    "points_total": 22,
     "points_github": 0,
     "points_content": 0,
-    "points_forum": 17,
+    "points_forum": 22,
     "issues_created": 0,
     "prs_created": 0,
     "prs_merged": 0,
     "blog_posts": 0,
-    "topics_created": 3,
+    "topics_created": 4,
     "replies": 1,
     "solutions": 0,
     "github_issues": [],
@@ -37,6 +37,11 @@
             "title": "Plans to certify PSMDB 8.0.38 for the MongoDB operator?",
             "url": "https:\/\/forums.percona.com\/t\/plans-to-certify-psmdb-8-0-38-for-the-mongodb-operator",
             "date": "2026-11-18"
+        },
+        {
+            "title": "WT-19295 backport to PSMDB 8.0",
+            "url": "https:\/\/forums.percona.com\/t\/wt-19295-backport-to-psmdb-8-0",
+            "date": "2026-12-22"
         }
     ],
     "forum_replies": [
