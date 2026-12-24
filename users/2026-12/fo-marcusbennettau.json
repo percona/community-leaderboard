@@ -1,0 +1,34 @@
+{
+    "user_key": "fo-marcusbennettau",
+    "display_name": "Marcus Bennett",
+    "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/m\/2bfe46\/120.png",
+    "profile_url": "\/web\/leaderboard\/profile?forum=MarcusBennettAU",
+    "github_login": null,
+    "forum_username": "MarcusBennettAU",
+    "period": "2026-12",
+    "period_label": "December 2026",
+    "generated_at": "2026-12-24T04:12:50+00:00",
+    "points_total": 2,
+    "points_github": 0,
+    "points_content": 0,
+    "points_forum": 2,
+    "issues_created": 0,
+    "prs_created": 0,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 1,
+    "solutions": 0,
+    "github_issues": [],
+    "github_prs": [],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [
+        {
+            "topic_title": "PMM - disk latency graph",
+            "url": "https:\/\/forums.percona.com\/t\/pmm-disk-latency-graph\/5",
+            "date": "2026-12-23"
+        }
+    ],
+    "forum_solutions": []
+}
