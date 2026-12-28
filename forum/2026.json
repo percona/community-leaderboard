@@ -2,7 +2,7 @@
     "period": "2026",
     "period_type": "year",
     "period_label": "2026",
-    "generated_at": "2026-12-27T04:11:05+00:00",
+    "generated_at": "2026-12-28T04:11:10+00:00",
     "category": "forum",
     "top30": [
         {
@@ -91,6 +91,27 @@
         },
         {
             "rank": 5,
+            "user_key": "fo-ly_kimmeng",
+            "name": "Ly_Kimmeng",
+            "display_name": "Ly Kimmeng",
+            "avatar_url": "https:\/\/forums.percona.com\/user_avatar\/forums.percona.com\/ly_kimmeng\/120\/23228_2.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=Ly_Kimmeng",
+            "github_login": null,
+            "forum_username": "Ly_Kimmeng",
+            "points_total": 30,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 30,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 6,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 6,
             "user_key": "fo-ramasamy",
             "name": "Ramasamy",
             "display_name": "Ramasamy",
@@ -111,7 +132,7 @@
             "solutions": 0
         },
         {
-            "rank": 6,
+            "rank": 7,
             "user_key": "fo-ipcmlr",
             "name": "ipcmlr",
             "display_name": "ipcmlr",
@@ -132,7 +153,7 @@
             "solutions": 0
         },
         {
-            "rank": 7,
+            "rank": 8,
             "user_key": "fo-daniel_osuntoyinbo",
             "name": "Daniel_Osuntoyinbo",
             "display_name": "Daniel Osuntoyinbo",
@@ -140,27 +161,6 @@
             "profile_url": "\/web\/leaderboard\/profile?forum=Daniel_Osuntoyinbo",
             "github_login": null,
             "forum_username": "Daniel_Osuntoyinbo",
-            "points_total": 25,
-            "points_github": 0,
-            "points_content": 0,
-            "points_forum": 25,
-            "issues_created": 0,
-            "prs_created": 0,
-            "prs_merged": 0,
-            "blog_posts": 0,
-            "topics_created": 5,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 8,
-            "user_key": "fo-ly_kimmeng",
-            "name": "Ly_Kimmeng",
-            "display_name": "Ly Kimmeng",
-            "avatar_url": "https:\/\/forums.percona.com\/user_avatar\/forums.percona.com\/ly_kimmeng\/120\/23228_2.png",
-            "profile_url": "\/web\/leaderboard\/profile?forum=Ly_Kimmeng",
-            "github_login": null,
-            "forum_username": "Ly_Kimmeng",
             "points_total": 25,
             "points_github": 0,
             "points_content": 0,
