@@ -2,7 +2,7 @@
     "period": "2026-Q4",
     "period_type": "quarter",
     "period_label": "Q4 2026",
-    "generated_at": "2026-12-28T04:11:10+00:00",
+    "generated_at": "2026-12-29T04:11:56+00:00",
     "category": "global",
     "top30": [
         {
@@ -205,6 +205,28 @@
         },
         {
             "rank": 10,
+            "user_key": "gh-pcbeingused33",
+            "name": "pcbeingused33",
+            "display_name": "Alex Castillo González",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/82875882?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=pcbeingused33",
+            "source": "GitHub",
+            "github_login": "pcbeingused33",
+            "forum_username": null,
+            "points_total": 225,
+            "points_github": 225,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 6,
+            "prs_merged": 1,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 11,
             "user_key": "bl-neil-armitage",
             "name": "Neil Armitage",
             "display_name": "Neil Armitage",
@@ -226,7 +248,7 @@
             "solutions": 0
         },
         {
-            "rank": 11,
+            "rank": 12,
             "user_key": "gh-aidiew",
             "name": "AidieW",
             "display_name": "AidieW",
@@ -248,7 +270,7 @@
             "solutions": 0
         },
         {
-            "rank": 12,
+            "rank": 13,
             "user_key": "gh-kr-ravindra",
             "name": "KR-Ravindra",
             "display_name": "KR Ravindra",
@@ -270,7 +292,7 @@
             "solutions": 0
         },
         {
-            "rank": 13,
+            "rank": 14,
             "user_key": "gh-btriller",
             "name": "btriller",
             "display_name": "Bastian Triller",
@@ -292,7 +314,7 @@
             "solutions": 0
         },
         {
-            "rank": 14,
+            "rank": 15,
             "user_key": "gh-bvwells",
             "name": "bvwells",
             "display_name": "Ben Wells",
@@ -314,7 +336,7 @@
             "solutions": 0
         },
         {
-            "rank": 15,
+            "rank": 16,
             "user_key": "gh-joncbenderkh",
             "name": "joncbenderkh",
             "display_name": "joncbenderkh",
@@ -328,28 +350,6 @@
             "points_content": 0,
             "points_forum": 0,
             "issues_created": 2,
-            "prs_created": 3,
-            "prs_merged": 1,
-            "blog_posts": 0,
-            "topics_created": 0,
-            "replies": 0,
-            "solutions": 0
-        },
-        {
-            "rank": 16,
-            "user_key": "gh-pcbeingused33",
-            "name": "pcbeingused33",
-            "display_name": "Alex Castillo González",
-            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/82875882?v=4",
-            "profile_url": "\/web\/leaderboard\/profile?github=pcbeingused33",
-            "source": "GitHub",
-            "github_login": "pcbeingused33",
-            "forum_username": null,
-            "points_total": 150,
-            "points_github": 150,
-            "points_content": 0,
-            "points_forum": 0,
-            "issues_created": 0,
             "prs_created": 3,
             "prs_merged": 1,
             "blog_posts": 0,

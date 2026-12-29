@@ -2,7 +2,7 @@
     "period": "2026-12",
     "period_type": "month",
     "period_label": "December 2026",
-    "generated_at": "2026-12-28T04:11:10+00:00",
+    "generated_at": "2026-12-29T04:11:56+00:00",
     "category": "forum",
     "top30": [
         {
@@ -427,6 +427,48 @@
         },
         {
             "rank": 21,
+            "user_key": "fo-shutenoishi",
+            "name": "ShutenOishi",
+            "display_name": "Shuten Oishi",
+            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/s\/b5e925\/120.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=ShutenOishi",
+            "github_login": null,
+            "forum_username": "ShutenOishi",
+            "points_total": 5,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 5,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 1,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 22,
+            "user_key": "fo-gmautner",
+            "name": "gmautner",
+            "display_name": "Gilberto Mautner",
+            "avatar_url": "https:\/\/avatars.discourse-cdn.com\/v4\/letter\/g\/71c47a\/120.png",
+            "profile_url": "\/web\/leaderboard\/profile?forum=gmautner",
+            "github_login": null,
+            "forum_username": "gmautner",
+            "points_total": 5,
+            "points_github": 0,
+            "points_content": 0,
+            "points_forum": 5,
+            "issues_created": 0,
+            "prs_created": 0,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 1,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 23,
             "user_key": "fo-frankfil",
             "name": "frankfil",
             "display_name": "frankfil",
@@ -447,7 +489,7 @@
             "solutions": 0
         },
         {
-            "rank": 22,
+            "rank": 24,
             "user_key": "fo-sujithtee",
             "name": "sujithtee",
             "display_name": "Sujith T",
@@ -468,7 +510,7 @@
             "solutions": 0
         },
         {
-            "rank": 23,
+            "rank": 25,
             "user_key": "fo-marcusbennettau",
             "name": "MarcusBennettAU",
             "display_name": "Marcus Bennett",
@@ -489,7 +531,7 @@
             "solutions": 0
         },
         {
-            "rank": 24,
+            "rank": 26,
             "user_key": "fo-tom2026",
             "name": "Tom2026",
             "display_name": "Tom2026",
