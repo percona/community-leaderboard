@@ -1,11 +1,16 @@
 {
-    "generated_at": "2026-12-31T04:12:25+00:00",
-    "default_period": "2026",
+    "generated_at": "2027-01-01T04:11:44+00:00",
+    "default_period": "2027",
     "periods": [
         {
             "key": "all-time",
             "label": "All Time",
             "type": "all-time"
+        },
+        {
+            "key": "2027",
+            "label": "2027",
+            "type": "year"
         },
         {
             "key": "2026",
@@ -21,6 +26,11 @@
             "key": "2024",
             "label": "2024",
             "type": "year"
+        },
+        {
+            "key": "2027-Q1",
+            "label": "Q1 2027",
+            "type": "quarter"
         },
         {
             "key": "2026-Q4",
@@ -61,6 +71,11 @@
             "key": "2025-Q1",
             "label": "Q1 2025",
             "type": "quarter"
+        },
+        {
+            "key": "2027-01",
+            "label": "January 2027",
+            "type": "month"
         },
         {
             "key": "2026-12",
