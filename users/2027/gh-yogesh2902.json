@@ -1,0 +1,37 @@
+{
+    "user_key": "gh-yogesh2902",
+    "display_name": "Yogesh Bansal",
+    "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/83530731?v=4",
+    "profile_url": "\/web\/leaderboard\/profile?github=yogesh2902",
+    "github_login": "yogesh2902",
+    "forum_username": null,
+    "period": "2027",
+    "period_label": "2027",
+    "generated_at": "2027-01-02T04:11:04+00:00",
+    "points_total": 25,
+    "points_github": 25,
+    "points_content": 0,
+    "points_forum": 0,
+    "issues_created": 0,
+    "prs_created": 1,
+    "prs_merged": 0,
+    "blog_posts": 0,
+    "topics_created": 0,
+    "replies": 0,
+    "solutions": 0,
+    "github_issues": [],
+    "github_prs": [
+        {
+            "title": "Correct how strict mode handles CREATE TABLE ... AS SELECT",
+            "url": "https:\/\/github.com\/percona\/pxc-docs\/pull\/432",
+            "repo": "percona\/pxc-docs",
+            "date": "2027-01-01",
+            "merged": false,
+            "state": "open"
+        }
+    ],
+    "blog_list": [],
+    "forum_topics": [],
+    "forum_replies": [],
+    "forum_solutions": []
+}

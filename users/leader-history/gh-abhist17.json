@@ -1,0 +1,24 @@
+{
+    "user_key": "gh-abhist17",
+    "generated_at": "2027-01-02T04:11:04+00:00",
+    "summit_periods": [
+        {
+            "period_key": "2027",
+            "period_label": "2027",
+            "period_type": "year",
+            "rank": 1
+        },
+        {
+            "period_key": "2027-Q1",
+            "period_label": "Q1 2027",
+            "period_type": "quarter",
+            "rank": 1
+        },
+        {
+            "period_key": "2027-01",
+            "period_label": "January 2027",
+            "period_type": "month",
+            "rank": 1
+        }
+    ]
+}

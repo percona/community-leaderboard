@@ -2,7 +2,50 @@
     "period": "2027",
     "period_type": "year",
     "period_label": "2027",
-    "generated_at": "2027-01-01T04:11:44+00:00",
+    "generated_at": "2027-01-02T04:11:04+00:00",
     "category": "github",
-    "top30": []
+    "top30": [
+        {
+            "rank": 1,
+            "user_key": "gh-abhist17",
+            "name": "Abhist17",
+            "display_name": "Abhist ",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/180045168?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=Abhist17",
+            "github_login": "Abhist17",
+            "forum_username": null,
+            "points_total": 50,
+            "points_github": 50,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 2,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        },
+        {
+            "rank": 2,
+            "user_key": "gh-yogesh2902",
+            "name": "yogesh2902",
+            "display_name": "Yogesh Bansal",
+            "avatar_url": "https:\/\/avatars.githubusercontent.com\/u\/83530731?v=4",
+            "profile_url": "\/web\/leaderboard\/profile?github=yogesh2902",
+            "github_login": "yogesh2902",
+            "forum_username": null,
+            "points_total": 25,
+            "points_github": 25,
+            "points_content": 0,
+            "points_forum": 0,
+            "issues_created": 0,
+            "prs_created": 1,
+            "prs_merged": 0,
+            "blog_posts": 0,
+            "topics_created": 0,
+            "replies": 0,
+            "solutions": 0
+        }
+    ]
 }
